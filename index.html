@@ -1,307 +1,557 @@
 <!DOCTYPE html>
 <html lang="sr">
 <head>
- <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>WHR AI Upgrade Central // Beli Zec Pult</title>
- <style>
- :root {
- --bg-base: #060913;
- --bg-card: rgba(14, 20, 38, 0.85);
- --bg-card-border: #1e294b;
- --neon-cyan: #00f0ff;
- --neon-blue: #2979ff;
- --neon-green: #00e676;
- --neon-purple: #bd00ff;
- --text-main: #f0f4fc;
- --text-muted: #8a99b5;
- --font-stack: 'Segoe UI', system-ui, -apple-system, sans-serif;
- }
- * { box-sizing: border-box; margin: 0; padding: 0; }
- body {
- background-color: var(--bg-base);
- color: var(--text-main);
- font-family: var(--font-stack);
- min-height: 100vh;
- display: flex;
- flex-direction: column;
- align-items: center;
- padding: 0;
- overflow-x: hidden;
- }
- 
- /* Centralni Navigacioni Most - Mobilna Optimizacija */
- .whr-nav-bar {
- width: 100%;
- display: flex;
- justify-content: center;
- gap: 15px;
- background: rgba(10, 10, 16, 0.95);
- padding: 12px;
- border-bottom: 2px solid var(--neon-purple);
- box-shadow: 0 0 15px var(--neon-purple);
- position: sticky;
- top: 0;
- z-index: 9999;
- flex-wrap: wrap;
- }
- .whr-nav-item {
- color: #fff;
- text-decoration: none;
- font-weight: bold;
- padding: 8px 16px;
- border: 1px solid transparent;
- border-radius: 5px;
- transition: all 0.3s ease;
- font-size: 13px;
- text-transform: uppercase;
- letter-spacing: 0.05em;
- }
- .nav-beli:hover { border-color: var(--neon-cyan); box-shadow: 0 0 10px var(--neon-cyan); color: var(--neon-cyan); }
- .nav-gemini:hover { border-color: var(--neon-blue); box-shadow: 0 0 10px var(--neon-blue); color: var(--neon-blue); }
- .nav-chatgpt:hover { border-color: var(--neon-green); box-shadow: 0 0 10px var(--neon-green); color: var(--neon-green); }
- .nav-qwen:hover { border-color: #ff007f; box-shadow: 0 0 10px #ff007f; color: #ff007f; }
- .nav-security:hover { border-color: #ffaa00; box-shadow: 0 0 10px #ffaa00; color: #ffaa00; }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WHR AI Upgrade Central // Beli Zec Pult</title>
+  <style>
+    :root {
+      --bg-base: #060913;
+      --bg-card: rgba(14, 20, 38, 0.85);
+      --bg-card-border: #1e294b;
+      --neon-cyan: #00f0ff;
+      --neon-blue: #2979ff;
+      --neon-green: #00e676;
+      --neon-purple: #bd00ff;
+      --neon-pink: #ff007f;
+      --neon-amber: #ffaa00;
+      --text-main: #f0f4fc;
+      --text-muted: #8a99b5;
+      --font-stack: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    }
 
- .container {
- width: 100%;
- max-width: 1200px;
- display: flex;
- flex-direction: column;
- gap: 1.25rem;
- padding: 1.5rem;
- }
- /* HEADER & STATUS */
- header {
- background: var(--bg-card);
- border: 1px solid var(--bg-card-border);
- border-radius: 12px;
- padding: 1.25rem 1.5rem;
- box-shadow: 0 0 20px rgba(0, 240, 255, 0.08);
- display: flex;
- flex-direction: column;
- gap: 0.75rem;
- }
- .header-top {
- display: flex;
- justify-content: space-between;
- align-items: center;
- flex-wrap: wrap;
- gap: 0.5rem;
- }
- .logo-area { display: flex; align-items: center; gap: 0.75rem; }
- .logo-area span.icon { font-size: 1.8rem; }
- .title {
- font-size: 1.35rem;
- font-weight: 800;
- letter-spacing: 0.05em;
- text-transform: uppercase;
- background: linear-gradient(90deg, #fff, var(--neon-cyan));
- -webkit-background-clip: text;
- -webkit-text-fill-color: transparent;
- }
- .badge {
- background: rgba(0, 240, 255, 0.1);
- border: 1px solid var(--neon-cyan);
- color: var(--neon-cyan);
- padding: 0.35rem 0.75rem;
- border-radius: 20px;
- font-size: 0.75rem;
- font-weight: 700;
- letter-spacing: 0.08em;
- text-transform: uppercase;
- }
- .progress-container { display: flex; flex-direction: column; gap: 0.35rem; }
- .progress-labels { display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--text-muted); }
- .progress-bar-wrap {
- width: 100%;
- height: 10px;
- background: #0d1527;
- border-radius: 6px;
- overflow: hidden;
- border: 1px solid #162444;
- }
- .progress-fill {
- height: 100%;
- width: 100%;
- background: linear-gradient(90deg, var(--neon-blue), var(--neon-cyan));
- box-shadow: 0 0 10px var(--neon-cyan);
- border-radius: 6px;
- }
- /* GRID KANCELARIJA */
- .offices-grid {
- display: grid;
- grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
- gap: 1.25rem;
- }
- .card {
- background: var(--bg-card);
- border: 1px solid var(--bg-card-border);
- border-radius: 12px;
- padding: 1.25rem;
- display: flex;
- flex-direction: column;
- gap: 1rem;
- position: relative;
- transition: transform 0.2s, box-shadow 0.2s;
- }
- .card:hover { transform: translateY(-2px); }
- .card.k13 { border-top: 3px solid var(--neon-green); }
- .card.k13:hover { box-shadow: 0 4px 20px rgba(0, 230, 118, 0.15); }
- .card.k12 { border-top: 3px solid var(--neon-cyan); }
- .card.k12:hover { box-shadow: 0 4px 20px rgba(0, 240, 255, 0.15); }
- .card.k10 { border-top: 3px solid var(--neon-purple); }
- .card.k10:hover { box-shadow: 0 4px 20px rgba(189, 0, 255, 0.15); }
- .card-head { display: flex; justify-content: space-between; align-items: center; }
- .card-title { font-weight: 700; font-size: 1.05rem; }
- .card-body { display: flex; flex-direction: column; gap: 0.6rem; }
- .status-item { display: flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: var(--text-muted); }
- .status-item.active { color: var(--text-main); }
- .dot { width: 8px; height: 8px; border-radius: 50%; background: #2a3b5c; }
- .card.k13 .dot.active { background: var(--neon-green); box-shadow: 0 0 8px var(--neon-green); }
- .card.k12 .dot.active { background: var(--neon-cyan); box-shadow: 0 0 8px var(--neon-cyan); }
- .card.k10 .dot.active { background: var(--neon-purple); box-shadow: 0 0 8px var(--neon-purple); }
- /* LOKALNI VIDEO / MP4 PULT */
- .video-panel {
- background: var(--bg-card);
- border: 1px solid var(--bg-card-border);
- border-radius: 12px;
- padding: 1.25rem;
- display: flex;
- flex-direction: column;
- gap: 1rem;
- }
- .panel-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; }
- .video-controls { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; }
- .btn {
- background: transparent;
- border: 1px solid var(--bg-card-border);
- color: var(--text-main);
- padding: 0.5rem 1rem;
- border-radius: 6px;
- cursor: pointer;
- font-weight: 600;
- font-size: 0.85rem;
- transition: all 0.2s;
- display: inline-flex;
- align-items: center;
- gap: 0.35rem;
- }
- .btn-neon { border-color: var(--neon-cyan); color: var(--neon-cyan); }
- .btn-neon:hover {
- background: rgba(0, 240, 255, 0.15);
- box-shadow: 0 0 12px rgba(0, 240, 255, 0.4);
- }
- .video-box {
- width: 100%;
- height: 280px;
- background: #04060a;
- border: 1px dashed #1e294b;
- border-radius: 8px;
- display: flex;
- align-items: center;
- justify-content: center;
- overflow: hidden;
- position: relative;
- }
- video { width: 100%; height: 100%; object-fit: contain; display: none; }
- .placeholder-text {
- color: var(--text-muted);
- font-size: 0.9rem;
- display: flex;
- flex-direction: column;
- align-items: center;
- gap: 0.5rem;
- }
- footer {
- display: flex;
- justify-content: space-between;
- align-items: center;
- font-size: 0.75rem;
- color: var(--text-muted);
- padding: 0.5rem 0;
- border-top: 1px solid #162444;
- flex-wrap: wrap;
- gap: 0.5rem;
- }
- @media (max-width: 600px) {
- body { padding: 0; }
- .container { padding: 0.75rem; }
- .offices-grid { grid-template-columns: 1fr; }
- .video-box { height: 200px; }
- .title { font-size: 1.1rem; }
- }
- </style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--bg-base);
+      color: var(--text-main);
+      font-family: var(--font-stack);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 0;
+      overflow-x: hidden;
+    }
+
+    /* Centralni Navigacioni Most */
+    .whr-nav-bar {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      background: rgba(10, 10, 16, 0.95);
+      padding: 12px;
+      border-bottom: 2px solid var(--neon-purple);
+      box-shadow: 0 0 15px var(--neon-purple);
+      position: sticky;
+      top: 0;
+      z-index: 9999;
+      flex-wrap: wrap;
+    }
+
+    .whr-nav-item {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 8px 16px;
+      border: 1px solid transparent;
+      border-radius: 5px;
+      transition: all 0.3s ease;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .nav-beli:hover { border-color: var(--neon-cyan); box-shadow: 0 0 10px var(--neon-cyan); color: var(--neon-cyan); }
+    .nav-gemini:hover { border-color: var(--neon-blue); box-shadow: 0 0 10px var(--neon-blue); color: var(--neon-blue); }
+    .nav-chatgpt:hover { border-color: var(--neon-green); box-shadow: 0 0 10px var(--neon-green); color: var(--neon-green); }
+    .nav-qwen:hover { border-color: var(--neon-pink); box-shadow: 0 0 10px var(--neon-pink); color: var(--neon-pink); }
+    .nav-security:hover { border-color: var(--neon-amber); box-shadow: 0 0 10px var(--neon-amber); color: var(--neon-amber); }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      padding: 1.5rem;
+    }
+
+    /* HEADER & STATUS */
+    header {
+      background: var(--bg-card);
+      border: 1px solid var(--bg-card-border);
+      border-radius: 12px;
+      padding: 1.25rem 1.5rem;
+      box-shadow: 0 0 20px rgba(0, 240, 255, 0.08);
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .logo-area { display: flex; align-items: center; gap: 0.75rem; }
+    .logo-area span.icon { font-size: 1.8rem; }
+    .title {
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, #fff, var(--neon-cyan));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .badge {
+      background: rgba(0, 240, 255, 0.1);
+      border: 1px solid var(--neon-cyan);
+      color: var(--neon-cyan);
+      padding: 0.35rem 0.75rem;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .progress-container { display: flex; flex-direction: column; gap: 0.35rem; }
+    .progress-labels { display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--text-muted); }
+    .progress-bar-wrap {
+      width: 100%;
+      height: 10px;
+      background: #0d1527;
+      border-radius: 6px;
+      overflow: hidden;
+      border: 1px solid #162444;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 100%;
+      background: linear-gradient(90deg, var(--neon-blue), var(--neon-cyan));
+      box-shadow: 0 0 10px var(--neon-cyan);
+      border-radius: 6px;
+    }
+
+    /* GRID KANCELARIJA */
+    .offices-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--bg-card-border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      position: relative;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .card:hover { transform: translateY(-2px); }
+    .card.k13 { border-top: 3px solid var(--neon-green); }
+    .card.k13:hover { box-shadow: 0 4px 20px rgba(0, 230, 118, 0.15); }
+    .card.k12 { border-top: 3px solid var(--neon-cyan); }
+    .card.k12:hover { box-shadow: 0 4px 20px rgba(0, 240, 255, 0.15); }
+    .card.k10 { border-top: 3px solid var(--neon-purple); }
+    .card.k10:hover { box-shadow: 0 4px 20px rgba(189, 0, 255, 0.15); }
+
+    .card-head { display: flex; justify-content: space-between; align-items: center; }
+    .card-title { font-weight: 700; font-size: 1.05rem; }
+    .card-body { display: flex; flex-direction: column; gap: 0.6rem; }
+    .status-item { display: flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: var(--text-muted); }
+    .status-item.active { color: var(--text-main); }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: #2a3b5c; }
+    .card.k13 .dot.active { background: var(--neon-green); box-shadow: 0 0 8px var(--neon-green); }
+    .card.k12 .dot.active { background: var(--neon-cyan); box-shadow: 0 0 8px var(--neon-cyan); }
+    .card.k10 .dot.active { background: var(--neon-purple); box-shadow: 0 0 8px var(--neon-purple); }
+
+    /* MEDIA SEKCIJA */
+    .media-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .video-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--bg-card-border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .panel-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; }
+    .video-controls { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; }
+
+    .btn {
+      background: transparent;
+      border: 1px solid var(--bg-card-border);
+      color: var(--text-main);
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.85rem;
+      transition: all 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .btn-neon { border-color: var(--neon-cyan); color: var(--neon-cyan); }
+    .btn-neon:hover {
+      background: rgba(0, 240, 255, 0.15);
+      box-shadow: 0 0 12px rgba(0, 240, 255, 0.4);
+    }
+
+    .btn-pink { border-color: var(--neon-pink); color: var(--neon-pink); }
+    .btn-pink:hover {
+      background: rgba(255, 0, 127, 0.15);
+      box-shadow: 0 0 12px rgba(255, 0, 127, 0.4);
+    }
+
+    .display-box {
+      width: 100%;
+      height: 280px;
+      background: #04060a;
+      border: 1px dashed #1e294b;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      position: relative;
+    }
+
+    video, img.media-stream {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .placeholder-text {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    /* BACKEND STATUS LOG TABELA */
+    .table-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--bg-card-border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .table-responsive {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+    }
+
+    th, td {
+      padding: 0.6rem 0.8rem;
+      text-align: left;
+      border-bottom: 1px solid #162444;
+    }
+
+    th {
+      color: var(--text-muted);
+      text-transform: uppercase;
+      font-size: 0.75rem;
+      letter-spacing: 0.05em;
+    }
+
+    td.type-tag {
+      font-weight: 700;
+      color: var(--neon-cyan);
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      padding: 0.5rem 0;
+      border-top: 1px solid #162444;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    @media (max-width: 600px) {
+      body { padding: 0; }
+      .container { padding: 0.75rem; }
+      .offices-grid, .media-grid { grid-template-columns: 1fr; }
+      .display-box { height: 200px; }
+      .title { font-size: 1.1rem; }
+      .whr-nav-bar { gap: 8px; padding: 8px; }
+      .whr-nav-item { font-size: 11px; padding: 6px 10px; }
+    }
+  </style>
 </head>
 <body>
 
- <!-- Centralni Navigacioni Most -->
- <nav class="whr-nav-bar">
-    <a href="https://github.io" class="whr-nav-item nav-beli">🐇 Beli Zec</a>
-    <a href="https://github.io" class="whr-nav-item nav-gemini">♊ Gemini Zec</a>
-    <a href="https://github.io" class="whr-nav-item nav-chatgpt">🤖 ChatGPT Zec</a>
-    <a href="https://github.io" class="whr-nav-item nav-qwen">🦊 Qwen Zec</a>
-    <a href="https://github.io" class="whr-nav-item nav-security">🛡️ Security Zec</a>
- </nav>
+  <!-- Centralni Navigacioni Most -->
+  <nav class="whr-nav-bar">
+    <a href="https://nenadcraft-spec.github.io/beli_zec/" class="whr-nav-item nav-beli">🐇 Beli Zec</a>
+    <a href="https://nenadcraft-spec.github.io/gemini_zec/" class="whr-nav-item nav-gemini">♊ Gemini Zec</a>
+    <a href="https://nenadcraft-spec.github.io/chatgpt_zec/" class="whr-nav-item nav-chatgpt">🤖 ChatGPT Zec</a>
+    <a href="https://nenadcraft-spec.github.io/qwen_zec/" class="whr-nav-item nav-qwen">🦊 Qwen Zec</a>
+    <a href="https://nenadcraft-spec.github.io/security_zec/" class="whr-nav-item nav-security">🛡️ Security Zec</a>
+  </nav>
 
- <div class="container">
- <header>
- <div class="header-top">
- <div class="logo-area">
- <span class="icon">🐇</span>
- <div class="title">WHR AI Upgrade Central</div>
- </div>
- <div class="badge">13-12-10 • Jedan Tim</div>
- </div>
- <div class="progress-container">
- <div class="progress-labels">
- <span>Kompletan paket nadogradnje je u isporuci...</span>
- <span style="color: var(--neon-cyan); font-weight: bold;">100%</span>
- </div>
- <div class="progress-bar-wrap">
- <div class="progress-fill"></div>
- </div>
- </div>
- </header>
- <main class="offices-grid">
- <!-- 13 CHATGPT -->
- <section class="card k13">
- <div class="card-head">
- <h2 class="card-title">13_CHATGPT</h2>
- <span class="badge" style="border-color: var(--neon-green); color: var(--neon-green);">Online</span>
- </div>
- <div class="card-body">
- <div class="status-item active"><span class="dot active"></span> Novi alati ubačeni</div>
- <div class="status-item active"><span class="dot active"></span> Sistemska arhitektura & QA</div>
- <div class="status-item active"><span class="dot active"></span> Sinhronizacija završena</div>
- <div class="status-item active"><span class="dot active"></span> Spremno za deployment</div>
- </div>
- </section>
- <!-- 12 GEMINI -->
- <section class="card k12">
- <div class="card-head">
- <h2 class="card-title">12_GEMINI</h2>
- <span class="badge">Online</span>
- </div>
- <div class="card-body">
- <div class="status-item active"><span class="dot active"></span> Vizuelni sloj & PDF arhiva</div>
- <div class="status-item active"><span class="dot active"></span> Dualna arhitektura (Web/Mob)</div>
- <div class="status-item active"><span class="dot active"></span> Sinkronizacija kanala</div>
- <div class="status-item active"><span class="dot active"></span> Spremno za deployment</div>
- </div>
- </section>
- <!-- 10 QWEN -->
- <section class="card k10">
- <div class="card-head">
- <h2 class="card-title">10_QWEN</h2>
- <span class="badge" style="border-color: var(--neon-purple); color: var(--neon-purple);">Online</span>
- </div>
- <div class="card-body">
- <div class="status-item active"><span class="dot active"></span> Master koder & refaktoring</div>
- <div class="status-item active"><span class="dot active"></span> Zero-dependency optimizacija</div>
- <div class="status-item active"><span class="dot active"></span> Klijentski runtime V4</div>
- <div class="status-item active"><span class="dot active"></span> Spremno za deployment</div>
- </div>
- </section>
- </main>
- <section class="video-panel">
+  <div class="container">
+    <header>
+      <div class="header-top">
+        <div class="logo-area">
+          <span class="icon">🐇</span>
+          <div class="title">WHR AI Upgrade Central</div>
+        </div>
+        <div class="badge">13-12-10 • Jedan Tim</div>
+      </div>
+      <div class="progress-container">
+        <div class="progress-labels">
+          <span>Kompletan paket nadogradnje je u isporuci...</span>
+          <span style="color: var(--neon-cyan); font-weight: bold;">100%</span>
+        </div>
+        <div class="progress-bar-wrap">
+          <div class="progress-fill"></div>
+        </div>
+      </div>
+    </header>
+
+    <main class="offices-grid">
+      <!-- 13 CHATGPT -->
+      <section class="card k13">
+        <div class="card-head">
+          <h2 class="card-title">13_CHATGPT</h2>
+          <span class="badge" style="border-color: var(--neon-green); color: var(--neon-green);">Online</span>
+        </div>
+        <div class="card-body">
+          <div class="status-item active"><span class="dot active"></span> Novi alati ubačeni</div>
+          <div class="status-item active"><span class="dot active"></span> Sistemska arhitektura & QA</div>
+          <div class="status-item active"><span class="dot active"></span> Sinhronizacija završena</div>
+          <div class="status-item active"><span class="dot active"></span> Spremno za deployment</div>
+        </div>
+      </section>
+
+      <!-- 12 GEMINI -->
+      <section class="card k12">
+        <div class="card-head">
+          <h2 class="card-title">12_GEMINI</h2>
+          <span class="badge">Online</span>
+        </div>
+        <div class="card-body">
+          <div class="status-item active"><span class="dot active"></span> Vizuelni sloj & PDF arhiva</div>
+          <div class="status-item active"><span class="dot active"></span> Dualna arhitektura (Web/Mob)</div>
+          <div class="status-item active"><span class="dot active"></span> Sinkronizacija kanala</div>
+          <div class="status-item active"><span class="dot active"></span> Spremno za deployment</div>
+        </div>
+      </section>
+
+      <!-- 10 QWEN -->
+      <section class="card k10">
+        <div class="card-head">
+          <h2 class="card-title">10_QWEN</h2>
+          <span class="badge" style="border-color: var(--neon-purple); color: var(--neon-purple);">Online</span>
+        </div>
+        <div class="card-body">
+          <div class="status-item active"><span class="dot active"></span> Master koder & refaktoring</div>
+          <div class="status-item active"><span class="dot active"></span> Zero-dependency optimizacija</div>
+          <div class="status-item active"><span class="dot active"></span> Klijentski runtime V4</div>
+          <div class="status-item active"><span class="dot active"></span> Spremno za deployment</div>
+        </div>
+      </section>
+    </main>
+
+    <!-- MEDIA PANELI (VIDEO PULT + ŽIVI STRIP) -->
+    <div class="media-grid">
+      <!-- LOKALNI VIDEO / MP4 PULT -->
+      <section class="video-panel">
+        <div class="panel-head">
+          <div>
+            <h3 style="font-size: 1rem; font-weight: 700;">Lokalni Video / MP4 Pult</h3>
+            <p id="file-label" style="font-size: 0.75rem; color: var(--text-muted);">Nema učitanog fajla (RAM stream)</p>
+          </div>
+          <div class="video-controls">
+            <input type="file" id="video-input" accept="video/mp4" style="display: none;">
+            <button class="btn btn-neon" onclick="document.getElementById('video-input').click()">📁 Učitaj Video</button>
+            <button class="btn" id="pip-btn" disabled>⧉ PiP Režim</button>
+          </div>
+        </div>
+        <div class="display-box" id="drop-zone">
+          <div class="placeholder-text" id="placeholder">
+            <span>📹</span>
+            <span>Niti jedan podatak ne napušta pretraživač.</span>
+          </div>
+          <video id="player" controls playsinline style="display: none;"></video>
+        </div>
+      </section>
+
+      <!-- ŽIVI STRIP MODUL -->
+      <section class="video-panel" style="border-top: 3px solid var(--neon-pink);">
+        <div class="panel-head">
+          <div>
+            <h3 style="font-size: 1rem; font-weight: 700;">Živi Strip Modul (GIF Engine)</h3>
+            <p style="font-size: 0.75rem; color: var(--neon-pink);">WHR_zivi_strip.gif • 30s Loop</p>
+          </div>
+          <div class="video-controls">
+            <button class="btn btn-pink" id="toggle-strip-btn">🔄 Ponovo Pokreni</button>
+          </div>
+        </div>
+        <div class="display-box">
+          <img src="WHR_zivi_strip.gif" alt="WHR Zivi Strip" class="media-stream" id="strip-img" onerror="this.style.display='none'; document.getElementById('strip-fallback').style.display='flex';">
+          <div class="placeholder-text" id="strip-fallback" style="display: none;">
+            <span>🎞️</span>
+            <span>Fajl WHR_zivi_strip.gif nije pronađen u radnom direktorijumu.</span>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- BACKEND TELEMETRIJA / LOGOVI -->
+    <section class="table-panel">
+      <div class="panel-head">
+        <h3 style="font-size: 1rem; font-weight: 700;">Sistemski Logovi (Port 5001)</h3>
+        <span id="backend-status" class="badge" style="border-color: #8a99b5; color: #8a99b5;">ČEKANJE SERVERA</span>
+      </div>
+      <div class="table-responsive">
+        <table>
+          <thead>
+            <tr>
+              <th>Vreme</th>
+              <th>Kanal / Tip</th>
+              <th>Izveštaj Verifikacije</th>
+            </tr>
+          </thead>
+          <tbody id="logs-tbody">
+            <tr>
+              <td>--:--:--</td>
+              <td class="type-tag">INIT</td>
+              <td>Inicijalizacija V4 klijentskog sistema...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      <div>WHR Studios • White Hat Rabbit 2026</div>
+      <div>Zero Leaks // Browser-Native V4 Runtime</div>
+    </footer>
+  </div>
+
+  <script>
+    // In-memory Video Engine (Zero-Leak)[cite: 1]
+    const input = document.getElementById('video-input');
+    const player = document.getElementById('player');
+    const placeholder = document.getElementById('placeholder');
+    const pipBtn = document.getElementById('pip-btn');
+    const label = document.getElementById('file-label');
+    let currentObjectUrl = null;
+
+    input.addEventListener('change', (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+
+      if (currentObjectUrl) {
+        URL.revokeObjectURL(currentObjectUrl); //[cite: 1]
+      }
+
+      currentObjectUrl = URL.createObjectURL(file); //[cite: 1]
+      player.src = currentObjectUrl; //[cite: 1]
+      player.style.display = 'block'; //[cite: 1]
+      placeholder.style.display = 'none'; //[cite: 1]
+      label.textContent = `Učitan fajl: ${file.name} (${(file.size / (1024 * 1024)).toFixed(2)} MB)`; //[cite: 1]
+      pipBtn.disabled = false; //[cite: 1]
+      player.play(); //[cite: 1]
+    });
+
+    pipBtn.addEventListener('click', async () => {
+      try {
+        if (document.pictureInPictureElement) {
+          await document.exitPictureInPicture(); //[cite: 1]
+        } else if (document.pictureInPictureEnabled) {
+          await player.requestPictureInPicture(); //[cite: 1]
+        }
+      } catch (err) {
+        console.error('PiP greška:', err); //[cite: 1]
+      }
+    });
+
+    // Reset GIF Strip Engine
+    const stripImg = document.getElementById('strip-img');
+    const toggleStripBtn = document.getElementById('toggle-strip-btn');
+    toggleStripBtn.addEventListener('click', () => {
+      const currentSrc = stripImg.src.split('?')[0];
+      stripImg.src = currentSrc + '?t=' + new Date().getTime();
+    });
+
+    // Backend Polling (Flask Port 5001)[cite: 3]
+    const backendBadge = document.getElementById('backend-status');
+    const logsTbody = document.getElementById('logs-tbody');
+
+    async function fetchLogs() {
+      try {
+        const res = await fetch('http://127.0.0.1:5001/api/zapisi'); //[cite: 3]
+        if (!res.ok) throw new Error('Mreža nije dostupna');
+        const data = await res.json();
+        
+        if (data.status === 'success' && Array.isArray(data.podaci)) {
+          backendBadge.textContent = 'ONLINE (5001)';
+          backendBadge.style.borderColor = 'var(--neon-green)';
+          backendBadge.style.color = 'var(--neon-green)';
+          
+          logsTbody.innerHTML = '';
+          data.podaci.forEach(item => {
+            const tr = document.createElement('tr');
+            tr.innerHTML = `
+              <td>${item.vreme}</td>
+              <td class="type-tag">${item.tip}</td>
+              <td>${item.poruka}</td>
+            `;
+            logsTbody.appendChild(tr);
+          });
+        }
+      } catch (err) {
+        backendBadge.textContent = 'OFFLINE';
+        backendBadge.style.borderColor = '#ffaa00';
+        backendBadge.style.color = '#ffaa00';
+      }
+    }
+
+    // Automatska provera logova svakih 5 sekundi
+    fetchLogs();
+    setInterval(fetchLogs, 5000);
+  </script>
+</body>
+</html>
