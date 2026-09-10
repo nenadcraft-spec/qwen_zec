@@ -2,508 +2,211 @@
 <html lang="sr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#01070d">
-  <title>WHR STUDIOS — 10 // Qwen Kancelarija v4</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WHR AI Upgrade Central // Beli Zec Pult V4.1</title>
   <style>
     :root {
-      --bg-deep: #01070d;
-      --bg-surface: #04101e;
-      --bg-glass: rgba(5, 20, 38, 0.88);
-      --border-soft: rgba(0, 242, 255, 0.22);
-      --border-bright: rgba(0, 242, 255, 0.65);
-      --text: #f0faff;
-      --soft: #8eb3c7;
-      --theme: #00f2ff;
-      --theme-glow: rgba(0, 242, 255, 0.35);
-      --green: #24e96f;
-      --amber: #ffb000;
-      --red: #ff4d62;
-      --purple: #bf5af2;
-      --topbar-h: 64px;
+      --bg-base: #060913;
+      --bg-card: rgba(14, 20, 38, 0.85);
+      --bg-card-border: #1e294b;
+      --neon-cyan: #00f0ff;
+      --neon-blue: #2979ff;
+      --neon-green: #00e676;
+      --neon-purple: #bd00ff;
+      --neon-red: #ff3366;
+      --text-main: #f0f4fc;
+      --text-muted: #8a99b5;
+      --font-stack: 'Segoe UI', system-ui, -apple-system, sans-serif;
     }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-    html, body {
-      width: 100%; min-height: 100vh;
-      background: var(--bg-deep); color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, monospace;
-      overflow-x: hidden; overflow-y: auto;
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-base);
+      color: var(--text-main);
+      font-family: var(--font-stack);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 1.5rem;
+      overflow-x: hidden;
     }
-
-    body::before {
-      content: ""; position: fixed; inset: 0; z-index: -2; pointer-events: none;
-      background-image:
-        radial-gradient(circle at 50% 10%, rgba(0, 242, 255, 0.12), transparent 45rem),
-        radial-gradient(circle at 10% 90%, rgba(191, 90, 242, 0.08), transparent 35rem);
+    .container { width: 100%; max-width: 1200px; display: flex; flex-direction: column; gap: 1.25rem; }
+    
+    /* HEADER */
+    header {
+      background: var(--bg-card);
+      border: 1px solid var(--bg-card-border);
+      border-radius: 12px;
+      padding: 1.25rem 1.5rem;
+      box-shadow: 0 0 20px rgba(0, 240, 255, 0.08);
+      display: flex; flex-direction: column; gap: 0.75rem;
     }
-    body::after {
-      content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
-      background-image:
-        linear-gradient(rgba(255, 255, 255, 0.018) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255, 255, 255, 0.018) 1px, transparent 1px);
-      background-size: 26px 26px;
+    .header-top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; }
+    .logo-area { display: flex; align-items: center; gap: 0.75rem; }
+    .logo-area span.icon { font-size: 1.8rem; }
+    .title {
+      font-size: 1.35rem; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase;
+      background: linear-gradient(90deg, #fff, var(--neon-cyan));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     }
-
-    button, a, input, textarea { font: inherit; }
-    button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid var(--theme); outline-offset: 3px; }
-
-    .os-topbar {
-      position: sticky; top: 0; z-index: 90; height: var(--topbar-h);
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 0 20px; border-bottom: 1px solid var(--border-soft);
-      background: rgba(1, 7, 13, 0.85); backdrop-filter: blur(18px);
+    .badge {
+      background: rgba(0, 240, 255, 0.1); border: 1px solid var(--neon-cyan); color: var(--neon-cyan);
+      padding: 0.35rem 0.75rem; border-radius: 20px; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
     }
-    .os-identity strong { font-size: 13px; letter-spacing: 1.8px; color: var(--theme); }
-    .os-identity small { font-size: 9px; color: var(--soft); letter-spacing: 1.2px; font-weight: bold; }
+    .progress-container { display: flex; flex-direction: column; gap: 0.35rem; }
+    .progress-labels { display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--text-muted); }
+    .progress-bar-wrap { width: 100%; height: 10px; background: #0d1527; border-radius: 6px; overflow: hidden; border: 1px solid #162444; }
+    .progress-fill { height: 100%; width: 100%; background: linear-gradient(90deg, var(--neon-blue), var(--neon-cyan)); box-shadow: 0 0 10px var(--neon-cyan); border-radius: 6px; }
 
-    .os-status-pill {
-      display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px;
-      border: 1px solid var(--status-color, var(--theme)); border-radius: 999px;
-      color: var(--status-color, var(--theme));
-      background: color-mix(in srgb, var(--status-color, var(--theme)) 10%, transparent);
-      font: 900 10px/1 monospace; letter-spacing: 1px; cursor: pointer;
-    }
-    .os-status-pill .dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; box-shadow: 0 0 8px currentColor; }
-
-    .desk-shell { width: min(1200px, 100%); margin: 0 auto; padding: 20px 16px 80px; display: flex; flex-direction: column; gap: 24px; }
-
+    /* NOVO: CENTRALNI NAVIGACIONI BAR (TRAFFIC NAV) */
     .traffic-nav {
       display: flex; align-items: center; flex-wrap: wrap; gap: 8px; padding: 10px 16px;
-      background: var(--bg-glass); border: 1px solid var(--border-soft); border-radius: 10px;
+      background: var(--bg-card); border: 1px solid var(--bg-card-border); border-radius: 10px;
       font: 800 10px/1.4 monospace; letter-spacing: 1px;
     }
-    .traffic-nav a { color: var(--purple); text-decoration: none; }
-    .traffic-nav .curr { color: var(--theme); }
+    .traffic-nav a { color: var(--neon-purple); text-decoration: none; transition: color 0.2s; }
+    .traffic-nav a:hover { color: var(--neon-cyan); text-decoration: underline; }
+    .traffic-nav .sep { color: var(--text-muted); }
+    .traffic-nav .curr { color: var(--neon-cyan); }
 
-    .center-stage {
-      display: grid; grid-template-columns: minmax(300px, 0.9fr) minmax(360px, 1.3fr);
-      gap: 20px; align-items: stretch;
+    /* GRID KANCELARIJA */
+    .offices-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.25rem; }
+    .card {
+      background: var(--bg-card); border: 1px solid var(--bg-card-border); border-radius: 12px; padding: 1.25rem;
+      display: flex; flex-direction: column; gap: 1rem; position: relative; transition: transform 0.2s, box-shadow 0.2s;
     }
-    @media (max-width: 820px) { .center-stage { grid-template-columns: 1fr; } }
+    .card:hover { transform: translateY(-2px); }
+    .card.k13 { border-top: 3px solid var(--neon-green); }
+    .card.k13:hover { box-shadow: 0 4px 20px rgba(0, 230, 118, 0.15); }
+    .card.k12 { border-top: 3px solid var(--neon-cyan); }
+    .card.k12:hover { box-shadow: 0 4px 20px rgba(0, 240, 255, 0.15); }
+    .card.k10 { border-top: 3px solid var(--neon-purple); }
+    .card.k10:hover { box-shadow: 0 4px 20px rgba(189, 0, 255, 0.15); }
+    .card-head { display: flex; justify-content: space-between; align-items: center; }
+    .card-title { font-weight: 700; font-size: 1.05rem; }
+    .card-body { display: flex; flex-direction: column; gap: 0.6rem; }
+    .status-item { display: flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: var(--text-muted); }
+    .status-item.active { color: var(--text-main); }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: #2a3b5c; }
+    .card.k13 .dot.active { background: var(--neon-green); box-shadow: 0 0 8px var(--neon-green); }
+    .card.k12 .dot.active { background: var(--neon-cyan); box-shadow: 0 0 8px var(--neon-cyan); }
+    .card.k10 .dot.active { background: var(--neon-purple); box-shadow: 0 0 8px var(--neon-purple); }
 
-    .office-door-card {
-      min-height: 320px; border: 1px solid var(--border-bright); border-radius: 20px;
-      background: radial-gradient(circle at center, #072238 0%, #01070d 80%);
-      cursor: pointer; display: flex; flex-direction: column; justify-content: space-between;
-      padding: 22px; box-shadow: 0 16px 45px rgba(0, 0, 0, 0.6), inset 0 0 35px var(--theme-glow);
-      transition: transform 0.2s, border-color 0.2s;
+    /* VIDEO PULT & KONZOLA */
+    .bottom-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 1.25rem; }
+    @media (max-width: 900px) { .bottom-grid { grid-template-columns: 1fr; } }
+    
+    .video-panel, .console-panel {
+      background: var(--bg-card); border: 1px solid var(--bg-card-border); border-radius: 12px; padding: 1.25rem;
+      display: flex; flex-direction: column; gap: 1rem;
     }
-    .office-door-card:hover { transform: translateY(-3px) scale(1.01); border-color: var(--theme); }
-    .door-top { display: flex; justify-content: space-between; align-items: flex-start; }
-    .door-tag { font: 900 10px/1 monospace; color: var(--theme); letter-spacing: 2px; }
-    .door-auth-badge {
-      font: 900 9px/1 monospace; padding: 5px 8px; border-radius: 6px;
-      background: rgba(255, 77, 98, 0.12); border: 1px solid var(--red); color: var(--red);
+    .panel-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; }
+    .video-controls { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; }
+    .btn {
+      background: transparent; border: 1px solid var(--bg-card-border); color: var(--text-main); padding: 0.5rem 1rem;
+      border-radius: 6px; cursor: pointer; font-weight: 600; font-size: 0.85rem; transition: all 0.2s;
+      display: inline-flex; align-items: center; gap: 0.35rem;
     }
-    .door-auth-badge.unlocked { background: rgba(0, 242, 255, 0.12); border-color: var(--theme); color: var(--theme); }
-    .door-symbol { font-size: 64px; line-height: 1; filter: drop-shadow(0 0 16px var(--theme)); display: block; margin-bottom: 8px; }
-    .door-graphic { text-align: center; margin: auto; }
-    .door-graphic strong { font-size: 20px; display: block; }
-    .door-graphic span { font: 800 10px/1.6 monospace; color: var(--soft); }
-    .door-footer { display: flex; justify-content: space-between; font: 800 10px/1 monospace; color: var(--green); }
+    .btn-neon { border-color: var(--neon-cyan); color: var(--neon-cyan); }
+    .btn-neon:hover { background: rgba(0, 240, 255, 0.15); box-shadow: 0 0 12px rgba(0, 240, 255, 0.4); }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+    
+    .video-box {
+      width: 100%; height: 280px; background: #04060a; border: 1px dashed #1e294b; border-radius: 8px;
+      display: flex; align-items: center; justify-content: center; overflow: hidden; position: relative;
+    }
+    video, img.gif-preview { width: 100%; height: 100%; object-fit: contain; display: none; }
+    .placeholder-text { color: var(--text-muted); font-size: 0.9rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; }
 
-    .chath-card {
-      background: var(--bg-glass); border: 1px solid var(--border-soft); border-radius: 20px;
-      padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;
+    /* KONZOLA */
+    .console-output {
+      background: #020408; border: 1px solid #162444; border-radius: 8px; padding: 1rem;
+      height: 280px; overflow-y: auto; font-family: 'Consolas', monospace; font-size: 0.8rem; line-height: 1.5;
     }
-    .chath-header { display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-soft); padding-bottom: 12px; }
-    .chath-header h2 { font-size: 15px; color: var(--theme); letter-spacing: 1.5px; }
-    .chath-badge { font: 900 9px/1 monospace; color: var(--amber); border: 1px solid var(--amber); padding: 4px 8px; border-radius: 5px; }
+    .log-entry { margin-bottom: 4px; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 2px; }
+    .log-time { color: var(--text-muted); margin-right: 8px; }
+    .log-sys { color: var(--neon-cyan); }
+    .log-ok { color: var(--neon-green); }
+    .log-err { color: var(--neon-red); }
+    .log-warn { color: var(--neon-purple); }
 
-    .pipeline-diagram {
-      display: flex; justify-content: space-between; gap: 6px; padding: 10px 14px;
-      background: #010408; border: 1px solid rgba(255,255,255,0.06); border-radius: 10px; font: 800 9px/1 monospace;
+    footer {
+      display: flex; justify-content: space-between; align-items: center; font-size: 0.75rem;
+      color: var(--text-muted); padding: 0.5rem 0; border-top: 1px solid #162444; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem;
     }
-    .pipeline-step.active { color: var(--theme); text-shadow: 0 0 8px var(--theme); }
-
-    .chath-input-group textarea {
-      width: 100%; min-height: 80px; background: #020a14; border: 1px solid var(--border-soft);
-      border-radius: 10px; color: var(--text); padding: 12px; font: 12px/1.6 monospace; resize: vertical;
-    }
-    .chath-input-group textarea:focus { border-color: var(--theme); outline: none; }
-
-    .route-selector { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 10px; }
-    .btn-route {
-      padding: 8px 10px; border: 1px solid var(--border-soft); background: rgba(255,255,255,0.02);
-      border-radius: 8px; color: var(--text); font: 800 9px/1 monospace; cursor: pointer; text-align: center;
-    }
-    .btn-route.selected { border-color: var(--theme); color: var(--theme); background: rgba(0, 242, 255, 0.1); }
-
-    .chath-actions { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-    .btn-dispatch {
-      padding: 10px 18px; border: 1px solid var(--theme); border-radius: 9px;
-      background: rgba(0, 242, 255, 0.1); color: var(--theme); font: 900 10px/1 monospace; cursor: pointer;
-    }
-    .btn-dispatch:hover { background: var(--theme); color: #000; }
-
-    /* UNIFICIRANI MP4 VIDEO PULT */
-    .video-monitor-card {
-      background: #010811; border: 1px solid var(--border-bright); border-radius: 20px;
-      padding: 18px; display: flex; flex-direction: column; gap: 14px;
-      box-shadow: 0 16px 45px rgba(0,0,0,0.7), inset 0 0 30px var(--theme-glow);
-    }
-    .monitor-top {
-      display: flex; justify-content: space-between; align-items: center;
-      font: 900 10px/1 monospace; letter-spacing: 1.5px;
-    }
-    .video-viewport {
-      width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 12px;
-      border: 1px solid var(--border-soft); overflow: hidden; display: flex; align-items: center;
-      justify-content: center; position: relative;
-    }
-    .video-viewport video { width: 100%; height: 100%; object-fit: contain; }
-    .video-placeholder {
-      text-align: center; color: var(--soft); font: 11px/1.6 monospace;
-    }
-    .video-placeholder strong { display: block; font-size: 15px; color: var(--text); margin-bottom: 4px; }
-    .monitor-controls {
-      display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
-    }
-    .btn-file-select {
-      padding: 8px 16px; border: 1px solid var(--theme); border-radius: 8px;
-      background: rgba(0, 242, 255, 0.12); color: var(--theme); font: 900 10px/1 monospace;
-      cursor: pointer; transition: 0.15s;
-    }
-    .btn-file-select:hover { background: var(--theme); color: #000; }
-
-    .app-icon-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(105px, 1fr)); gap: 16px; }
-    .app-icon-btn {
-      aspect-ratio: 1; border-radius: 18px; background: linear-gradient(145deg, rgba(255,255,255,0.04), rgba(0,0,0,0.5)), #051422;
-      border: 1px solid var(--border-soft); display: flex; flex-direction: column; align-items: center;
-      justify-content: center; gap: 6px; padding: 8px; cursor: pointer; position: relative; color: var(--text); text-decoration: none;
-      transition: transform 0.16s, border-color 0.16s;
-    }
-    .app-icon-btn:hover { transform: translateY(-4px); border-color: var(--app-color, var(--theme)); }
-    .app-icon-symbol { font-size: 28px; }
-    .app-icon-label { font: 800 9px/1.2 monospace; text-align: center; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 100%; }
-    .app-status-badge { position: absolute; top: 6px; right: 6px; width: 7px; height: 7px; border-radius: 50%; background: var(--theme); box-shadow: 0 0 6px var(--theme); }
-
-    .os-window {
-      position: fixed; top: 100px; left: 100px; width: min(620px, 94vw); min-height: 400px;
-      background: var(--bg-surface); border: 1px solid var(--border-bright); border-radius: 16px;
-      z-index: 100; box-shadow: 0 24px 80px rgba(0,0,0,0.85); display: none; flex-direction: column; overflow: hidden; resize: both;
-    }
-    .os-window.active { display: flex; }
-    @media (max-width: 768px) { .os-window { top: 0 !important; left: 0 !important; width: 100% !important; height: 100dvh !important; border-radius: 0 !important; resize: none !important; } }
-
-    .window-titlebar { padding: 12px 16px; background: #01070d; border-bottom: 1px solid var(--border-soft); display: flex; justify-content: space-between; align-items: center; cursor: move; }
-    .window-title { font: 900 11px/1 monospace; color: var(--theme); letter-spacing: 1.5px; }
-    .btn-win-close { width: 14px; height: 14px; border-radius: 50%; border: none; background: var(--red); cursor: pointer; }
-    .window-body { flex: 1; padding: 18px; overflow-y: auto; display: flex; flex-direction: column; gap: 16px; }
-
-    dialog#gateDialog {
-      width: min(400px, 90vw); margin: auto; padding: 24px; border: 1px solid var(--theme);
-      border-radius: 16px; background: #031220; color: var(--text); box-shadow: 0 20px 70px rgba(0,0,0,0.85);
-    }
-    dialog#gateDialog::backdrop { background: rgba(0,0,0,0.8); backdrop-filter: blur(8px); }
-    dialog input { width: 100%; min-height: 40px; padding: 8px 12px; background: #01060d; border: 1px solid var(--border-soft); border-radius: 8px; color: var(--text); font: 13px monospace; margin-bottom: 12px; }
-    .dialog-btns { display: flex; gap: 10px; }
-    .dialog-btns button { flex: 1; min-height: 38px; border-radius: 8px; border: 1px solid var(--border-soft); background: transparent; color: var(--text); font: 900 10px/1 monospace; cursor: pointer; }
-    .dialog-btns .btn-confirm { border-color: var(--theme); background: rgba(0,242,255,0.15); color: var(--theme); }
   </style>
 </head>
 <body>
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <div class="logo-area">
+                    <span class="icon">🐇</span>
+                    <div class="title">WHR AI Upgrade Central</div>
+                </div>
+                <div class="badge">13-12-10 • Jedan Tim</div>
+            </div>
+            <div class="progress-container">
+                <div class="progress-labels">
+                    <span>Kompletan paket nadogradnje je u isporuci...</span>
+                    <span style="color: var(--neon-cyan); font-weight: bold;">100%</span>
+                </div>
+                <div class="progress-bar-wrap"><div class="progress-fill"></div></div>
+            </div>
+        </header>
 
-  <header class="os-topbar">
-    <div class="os-identity">
-      <strong>◇ WHR OS // KANCELARIJA 10</strong>
-      <small>QWEN MASTER KODER // VERZIJA V4</small>
-    </div>
-    <button id="globalStatusPill" class="os-status-pill" type="button">
-      <span class="dot"></span>
-      <span id="statusLabel">MAGISTRALA: OPERATIVNA</span>
-    </button>
-  </header>
+        <!-- NOVO: CENTRALNI NAVIGACIONI BAR -->
+        <nav class="traffic-nav">
+            <a href="https://nenadcraft-spec.github.io/beli_zec/">CENTRALA (01)</a>
+            <span class="sep">→</span>
+            <span class="curr">MOCKUP V4.1</span>
+            <span class="sep">→</span>
+            <a href="https://nenadcraft-spec.github.io/chatgpt_zec/">CHATGPT (13)</a>
+            <span class="sep">/</span>
+            <a href="https://nenadcraft-spec.github.io/gemini_zec/">GEMINI (12)</a>
+            <span class="sep">/</span>
+            <a href="https://nenadcraft-spec.github.io/qwen_zec/">QWEN (10)</a>
+        </nav>
 
-  <div class="desk-shell">
-    <nav class="traffic-nav">
-      <a href="https://nenadcraft-spec.github.io/beli_zec/">CENTRALA (01)</a>
-      <span class="sep">→</span>
-      <span class="curr">KANCELARIJA 10 (QWEN V4)</span>
-      <span class="sep">→</span>
-      <a href="https://nenadcraft-spec.github.io/chatgpt_zec/">CHATGPT (13)</a>
-      <span class="sep">/</span>
-      <a href="https://nenadcraft-spec.github.io/gemini_zec/">GEMINI (12)</a>
-    </nav>
+        <main class="offices-grid">
+            <section class="card k13">
+                <div class="card-head">
+                    <h2 class="card-title">13_CHATGPT</h2>
+                    <span class="badge" style="border-color: var(--neon-green); color: var(--neon-green);">Online</span>
+                </div>
+                <div class="card-body">
+                    <div class="status-item active"><span class="dot active"></span> Novi alati ubačeni</div>
+                    <div class="status-item active"><span class="dot active"></span> Sistemska arhitektura & QA</div>
+                    <div class="status-item active"><span class="dot active"></span> Sinhronizacija završena</div>
+                </div>
+            </section>
+            <section class="card k12">
+                <div class="card-head">
+                    <h2 class="card-title">12_GEMINI</h2>
+                    <span class="badge" style="border-color: var(--neon-cyan); color: var(--neon-cyan);">Online</span>
+                </div>
+                <div class="card-body">
+                    <div class="status-item active"><span class="dot active"></span> Vizuelni sloj & PDF arhiva</div>
+                    <div class="status-item active"><span class="dot active"></span> Dualna arhitektura (Web/Mob)</div>
+                    <div class="status-item active"><span class="dot active"></span> Sinkronizacija kanala</div>
+                </div>
+            </section>
+            <section class="card k10">
+                <div class="card-head">
+                    <h2 class="card-title">10_QWEN</h2>
+                    <span class="badge" style="border-color: var(--neon-purple); color: var(--neon-purple);">Online</span>
+                </div>
+                <div class="card-body">
+                    <div class="status-item active"><span class="dot active"></span> Master koder & refaktoring</div>
+                    <div class="status-item active"><span class="dot active"></span> Zero-dependency optimizacija</div>
+                    <div class="status-item active"><span class="dot active"></span> Klijentski runtime V4</div>
+                </div>
+            </section>
+        </main>
 
-    <section class="center-stage">
-      <div id="doorQwen" class="office-door-card" role="button" tabindex="0">
-        <div class="door-top">
-          <span class="door-tag">10 // KODERSKA KAPIJA</span>
-          <span id="authBadge" class="door-auth-badge">ZAKLJUČANO</span>
-        </div>
-        <div class="door-graphic">
-          <span class="door-symbol">⚡</span>
-          <strong>Qwen Master Koder</strong>
-          <span>POKUCAJ ZA REFAKTORING SINTAKSE</span>
-        </div>
-        <div class="door-footer">
-          <span>ZERO DEVIATION SINTAKSA</span>
-          <span>OTVORI KODERSKI PULT →</span>
-        </div>
-      </div>
-
-      <div class="chath-card">
-        <div class="chath-header">
-          <h2>CHAT-H BOT // KODERSKI DISPATCHER</h2>
-          <span class="chath-badge">TOKEN ŠTEDNJA = ON</span>
-        </div>
-        <div class="pipeline-diagram">
-          <span class="pipeline-step active">KOD</span>
-          <span class="pipe-arrow">→</span>
-          <span class="pipeline-step active">PARSIRANJE</span>
-          <span class="pipe-arrow">→</span>
-          <span class="pipeline-step">OPTIMIZACIJA</span>
-          <span class="pipe-arrow">→</span>
-          <span class="pipeline-step">EMISIJA</span>
-        </div>
-        <div class="chath-input-group">
-          <textarea id="chathPrompt" placeholder="Nalepi ES6 skriptu, HTML modul ili upit za optimizaciju memorijskih curenja..."></textarea>
-          <div class="route-selector">
-            <button class="btn-route selected" type="button" data-target="10_qwen">10 // QWEN</button>
-            <button class="btn-route" type="button" data-target="13_chatgpt">13 // CHATGPT</button>
-            <button class="btn-route" type="button" data-target="12_gemini">12 // GEMINI</button>
-          </div>
-        </div>
-        <div class="chath-actions">
-          <div id="chathLog" style="font: 9px monospace; color: var(--soft);">KODER = SPREMAN ZA REFAKTOR</div>
-          <button id="btnDispatch" class="btn-dispatch" type="button">REFAKTORIŠI</button>
-        </div>
-      </div>
-    </section>
-
-    <!-- UNIFICIRANI VIDEO MONITOR SEKCIJA -->
-    <section class="video-monitor-card">
-      <div class="monitor-top">
-        <span style="color: var(--cyan);">VIDEO // MP4 KODERSKI MONITOR</span>
-        <span style="color: var(--theme);">LOCAL PLAYBACK (ZERO-LEAK)</span>
-      </div>
-      <div class="video-viewport">
-        <video id="deskVideoPlayer" controls playsinline></video>
-        <div id="deskVideoPlaceholder" class="video-placeholder">
-          <strong>VELIKI KODERSKI EKRAN</strong>
-          <span>IZABERI LOKALNI MP4 // FAJL NE NAPUŠTA UREĐAJ</span>
-        </div>
-      </div>
-      <div class="monitor-controls">
-        <div id="videoFileStatus" style="font: 9px monospace; color: var(--soft);">MP4_APP_BRIDGE = NOT_CONNECTED</div>
-        <input type="file" id="deskVideoInput" accept="video/mp4,video/*" style="display: none;">
-        <button id="btnSelectVideo" class="btn-file-select" type="button">IZABERI MP4</button>
-      </div>
-    </section>
-
-    <div style="display:flex; justify-content:space-between; align-items:center; margin-top:10px;">
-      <span style="font: 900 11px monospace; color: var(--soft); letter-spacing: 2px;">WHR OPERATIVNI SISTEM // MODULI I ALATI</span>
-      <button id="btnResetWindows" style="background:none; border:1px solid var(--border-soft); color:var(--soft); padding:4px 10px; font:800 8px monospace; cursor:pointer;">RESET PROZORA</button>
-    </div>
-
-    <main class="app-icon-grid">
-      <a class="app-icon-btn" href="https://nenadcraft-spec.github.io/beli_zec/" style="--app-color: var(--red);">
-        <span class="app-status-badge" style="background:var(--red);"></span>
-        <span class="app-icon-symbol">🐇</span>
-        <span class="app-icon-label">01 Centrala</span>
-      </a>
-      <button class="app-icon-btn" type="button" data-open-win="win-refactor" style="--app-color: var(--theme);">
-        <span class="app-status-badge"></span>
-        <span class="app-icon-symbol">🛠️</span>
-        <span class="app-icon-label">Refaktoring</span>
-      </button>
-      <a class="app-icon-btn" href="https://nenadcraft-spec.github.io/chatgpt_zec/" style="--app-color: var(--green);">
-        <span class="app-status-badge" style="background:var(--green);"></span>
-        <span class="app-icon-symbol">📐</span>
-        <span class="app-icon-label">13 ChatGPT</span>
-      </a>
-      <a class="app-icon-btn" href="https://nenadcraft-spec.github.io/gemini_zec/" style="--app-color: var(--purple);">
-        <span class="app-status-badge" style="background:var(--purple);"></span>
-        <span class="app-icon-symbol">🔮</span>
-        <span class="app-icon-label">12 Gemini</span>
-      </a>
-      <button class="app-icon-btn" type="button" data-open-win="win-memory" style="--app-color: var(--green);">
-        <span class="app-status-badge" style="background:var(--green);"></span>
-        <span class="app-icon-symbol">💾</span>
-        <span class="app-icon-label">Blob Audit</span>
-      </button>
-      <a class="app-icon-btn" href="https://nenadcraft-spec.github.io/beli_zec/#engine" style="--app-color: var(--theme);">
-        <span class="app-status-badge"></span>
-        <span class="app-icon-symbol">🧪</span>
-        <span class="app-icon-label">Color Engine</span>
-      </a>
-    </main>
-  </div>
-
-  <div id="win-refactor" class="os-window" style="top: 80px; left: 60px;">
-    <div class="window-titlebar">
-      <span class="window-title">10 // ZERO DEVIATION KODERSKA RADIONICA</span>
-      <button class="btn-win-close" data-close-win="win-refactor"></button>
-    </div>
-    <div class="window-body">
-      <div style="padding:12px; background:#010408; border:1px solid var(--border-soft); border-radius:10px; font:11px/1.6 monospace;">
-        <strong>SINTAKSNA PRAVILA KANCELARIJE 10</strong><br>
-        • Nema spoljnih biblioteka (vanilla ES6+).<br>
-        • Strogo upravljanje memorijom (obavezan <code>URL.revokeObjectURL</code>).<br>
-        • Potpuna semantika i tastaturna pristupačnost.
-      </div>
-    </div>
-  </div>
-
-  <div id="win-memory" class="os-window" style="top: 120px; left: 120px;">
-    <div class="window-titlebar">
-      <span class="window-title">10 // MEMORY LEAK FORENZIKA</span>
-      <button class="btn-win-close" data-close-win="win-memory"></button>
-    </div>
-    <div class="window-body">
-      <p style="font: 12px/1.6 monospace; color: var(--soft);">Stanje lokalne alokacije:</p>
-      <div style="padding:10px; background:#010408; border:1px solid var(--theme); border-radius:8px; font:10px monospace; color:var(--theme);">
-        BLOB_LEAK_DETECTOR = 0 LEAKS<br>
-        DOM_RECYCLER = ACTIVE<br>
-        HASH_ROUTER = SYNCED
-      </div>
-    </div>
-  </div>
-
-  <dialog id="gateDialog">
-    <form id="gateForm" method="dialog">
-      <h3 style="color:var(--theme); margin-bottom:8px;">Kucanje // Kancelarija 10</h3>
-      <p id="gateHelpTxt" style="font-size:12px; color:var(--soft); margin-bottom:14px;">Unesi lozinku za lokalnu sesiju Kancelarije 10.</p>
-      <label style="font:900 9px monospace; color:var(--theme);">LOZINKA</label>
-      <input id="pwdField" type="password" required minlength="4" autocomplete="current-password">
-      <div id="pwdConfirmWrap" hidden>
-        <label style="font:900 9px monospace; color:var(--theme);">POTVRDI LOZINKU</label>
-        <input id="pwdConfirmField" type="password" minlength="4" autocomplete="new-password">
-      </div>
-      <div id="gateErrMsg" style="color:var(--red); font:9px monospace; min-height:14px; margin-bottom:8px;"></div>
-      <div class="dialog-btns">
-        <button type="button" id="btnCancelDialog">ODUSTANI</button>
-        <button type="submit" class="btn-confirm">POTVRDI</button>
-      </div>
-    </form>
-  </dialog>
-
-  <script>
-    "use strict";
-    const statuses = [
-      { key: "operational", label: "MAGISTRALA: OPERATIVNA", color: "#00f2ff" },
-      { key: "standby", label: "MAGISTRALA: STANDBY", color: "#ffb000" },
-      { key: "maintenance", label: "MAGISTRALA: ODRŽAVANJE", color: "#ff4d62" }
-    ];
-    const statusPill = document.getElementById("globalStatusPill");
-    const statusLabel = document.getElementById("statusLabel");
-    function setStatus(k) {
-      const s = statuses.find(x => x.key === k) || statuses[0];
-      statusPill.style.setProperty("--status-color", s.color);
-      statusLabel.textContent = s.label;
-      localStorage.setItem("whr_qwen_v4_status", s.key);
-    }
-    statusPill.addEventListener("click", () => {
-      const c = localStorage.getItem("whr_qwen_v4_status") || "operational";
-      const next = (statuses.findIndex(x => x.key === c) + 1) % statuses.length;
-      setStatus(statuses[next].key);
-    });
-    setStatus(localStorage.getItem("whr_qwen_v4_status") || "operational");
-
-    const doorQwen = document.getElementById("doorQwen");
-    const authBadge = document.getElementById("authBadge");
-    const gateDialog = document.getElementById("gateDialog");
-    const gateForm = document.getElementById("gateForm");
-    const pwdField = document.getElementById("pwdField");
-    const pwdConfirmField = document.getElementById("pwdConfirmField");
-    const pwdConfirmWrap = document.getElementById("pwdConfirmWrap");
-    const gateHelpTxt = document.getElementById("gateHelpTxt");
-    const gateErrMsg = document.getElementById("gateErrMsg");
-
-    let isUnlocked = sessionStorage.getItem("whr_qwen_v4_unlocked") === "yes";
-    function refreshDoor() {
-      if (isUnlocked) { authBadge.textContent = "OTKLJUČANO"; authBadge.classList.add("unlocked"); }
-      else { authBadge.textContent = "ZAKLJUČANO"; authBadge.classList.remove("unlocked"); }
-    }
-    function b64(b) { return btoa(String.fromCharCode(...b)); }
-    function deb64(s) { return Uint8Array.from(atob(s), c => c.charCodeAt(0)); }
-    async function hashPwd(p, s) {
-      const k = await crypto.subtle.importKey("raw", new TextEncoder().encode(p), "PBKDF2", false, ["deriveBits"]);
-      const bits = await crypto.subtle.deriveBits({ name: "PBKDF2", salt: s, iterations: 120000, hash: "SHA-256" }, k, 256);
-      return b64(new Uint8Array(bits));
-    }
-
-    doorQwen.addEventListener("click", () => {
-      if (isUnlocked) { openWin("win-refactor"); return; }
-      const first = !localStorage.getItem("whr_qwen_v4_verifier");
-      pwdConfirmWrap.hidden = !first;
-      pwdConfirmField.required = first;
-      gateHelpTxt.textContent = first ? "Prvi ulaz u Kancelariju 10: postavi lokalnu lozinku." : "Unesi lokalnu lozinku za ulaz.";
-      gateErrMsg.textContent = "";
-      gateForm.reset();
-      gateDialog.showModal();
-      pwdField.focus();
-    });
-
-    document.getElementById("btnCancelDialog").addEventListener("click", () => gateDialog.close());
-
-    gateForm.addEventListener("submit", async (e) => {
-      e.preventDefault();
-      const p = pwdField.value;
-      const v = localStorage.getItem("whr_qwen_v4_verifier");
-      try {
-        if (!v) {
-          if (p.length < 4) { gateErrMsg.textContent = "Minimalno 4 karaktera."; return; }
-          if (p !== pwdConfirmField.value) { gateErrMsg.textContent = "Lozinke se ne podudaraju."; return; }
-          const s = crypto.getRandomValues(new Uint8Array(16));
-          localStorage.setItem("whr_qwen_v4_salt", b64(s));
-          localStorage.setItem("whr_qwen_v4_verifier", await hashPwd(p, s));
-        } else {
-          const s = deb64(localStorage.getItem("whr_qwen_v4_salt"));
-          if (await hashPwd(p, s) !== v) { gateErrMsg.textContent = "Pristup odbijen: pogrešna lozinka."; return; }
-        }
-        isUnlocked = true;
-        sessionStorage.setItem("whr_qwen_v4_unlocked", "yes");
-        gateDialog.close();
-        refreshDoor();
-        openWin("win-refactor");
-      } catch (_) { gateErrMsg.textContent = "Kripto API greška."; }
-    });
-    refreshDoor();
-
-    /* MONITOR VIDEO LOGIKA (BLOB + PIP) */
-    const deskVideoPlayer = document.getElementById("deskVideoPlayer");
-    const deskVideoPlaceholder = document.getElementById("deskVideoPlaceholder");
-    const deskVideoInput = document.getElementById("deskVideoInput");
-    const btnSelectVideo = document.getElementById("btnSelectVideo");
-    const videoFileStatus = document.getElementById("videoFileStatus");
-    let currentVideoBlobUrl = null;
-
-    btnSelectVideo.addEventListener("click", () => deskVideoInput.click());
-    deskVideoInput.addEventListener("change", (e) => {
-      const file = e.target.files[0];
-      if (!file) return;
-      if (currentVideoBlobUrl) { URL.revokeObjectURL(currentVideoBlobUrl); }
-      currentVideoBlobUrl = URL.createObjectURL(file);
-      deskVideoPlayer.src = currentVideoBlobUrl;
-      deskVideoPlaceholder.style.display = "none";
-      videoFileStatus.textContent = `VIDEO // ${file.name} — lokalni MP4 je spreman za analizu.`;
-      videoFileStatus.style.color = "var(--theme)";
-      deskVideoPlayer.play().catch(() => {});
-    });
-
-    const windows = document.querySelectorAll(".os-window");
-    function openWin(id) {
-      const w = document.getElementById(id);
-      if (w) { w.classList.add("active"); w.style.zIndex = "110"; }
-    }
-    function closeWin(id) {
-      const w = document.getElementById(id);
-      if (w) w.classList.remove("active");
-    }
-    document.querySelectorAll("[data-open-win]").forEach(b => b.addEventListener("click", () => openWin(b.dataset.openWin)));
-    document.querySelectorAll("[data-close-win]").forEach(b => b.addEventListener("click", () => closeWin(b.dataset.closeWin)));
-    document.getElementById("btnResetWindows").addEventListener("click", () => windows.forEach(w => w.classList.remove("active")));
-
-    const btnDispatch = document.getElementById("btnDispatch");
-    const chathPrompt = document.getElementById("chathPrompt");
-    const chathLog = document.getElementById("chathLog");
-    btnDispatch.addEventListener("click", () => {
-      if (!chathPrompt.value.trim()) { chathLog.textContent = "GREŠKA: Nalog je prazan."; return; }
-      chathLog.textContent = "KODER IZVRŠIO AUDIT: Nema devijacija.";
-    });
-  </script>
-</body>
-</html>
+        <div class="bottom-grid">
+            <section class="video-panel">
+                <div class="panel-head">
+                    <div>
+                        <h3 style="font-size: 1rem; font-weight: 700;">Sigurnosni Pult & Živi Strip Engine</h3>
+                        <p id="file-label" style="font-size: 0.75rem; color: var(--text-muted);">Čekam kom
