@@ -1,0 +1,4353 @@
+{
+  "audio_id": "918025c3-af06-4245-9338-67532e0da193",
+  "status": "complete",
+  "words": [
+    {
+      "word": "🛡️ EVIDENCE",
+      "start_s": 7.465,
+      "end_s": 8.105,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " REPOR",
+      "start_s": 8.493,
+      "end_s": 8.563,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "T: FORMA",
+      "start_s": 8.563,
+      "end_s": 8.622,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " vs FORMA",
+      "start_s": 8.622,
+      "end_s": 8.697,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "T & KUNG",
+      "start_s": 8.697,
+      "end_s": 8.785,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " FU DISCIPLINE",
+      "start_s": 8.785,
+      "end_s": 8.785,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nNa osno",
+      "start_s": 8.785,
+      "end_s": 8.999,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "vu",
+      "start_s": 8.999,
+      "end_s": 9.134,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " tvo",
+      "start_s": 9.134,
+      "end_s": 9.198,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "g",
+      "start_s": 9.198,
+      "end_s": 9.373,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " te",
+      "start_s": 9.389,
+      "end_s": 9.504,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ks",
+      "start_s": 9.504,
+      "end_s": 9.679,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ta",
+      "start_s": 9.679,
+      "end_s": 9.949,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", siste",
+      "start_s": 12.024,
+      "end_s": 12.22,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "m",
+      "start_s": 12.22,
+      "end_s": 12.318,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "s",
+      "start_s": 12.318,
+      "end_s": 12.533,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ki",
+      "start_s": 12.533,
+      "end_s": 12.714,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " reg",
+      "start_s": 12.714,
+      "end_s": 12.92,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "is",
+      "start_s": 12.92,
+      "end_s": 12.983,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "tar",
+      "start_s": 12.983,
+      "end_s": 13.281,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " zak",
+      "start_s": 13.281,
+      "end_s": 13.392,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "l",
+      "start_s": 13.392,
+      "end_s": 13.436,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ju",
+      "start_s": 13.436,
+      "end_s": 13.553,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "č",
+      "start_s": 13.553,
+      "end_s": 13.633,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "a",
+      "start_s": 13.639,
+      "end_s": 13.719,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "va",
+      "start_s": 13.751,
+      "end_s": 13.751,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " sl",
+      "start_s": 13.751,
+      "end_s": 14.014,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ede",
+      "start_s": 14.058,
+      "end_s": 14.159,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "će",
+      "start_s": 14.159,
+      "end_s": 14.252,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " ele",
+      "start_s": 14.252,
+      "end_s": 14.388,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ment",
+      "start_s": 14.388,
+      "end_s": 14.62,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "e ",
+      "start_s": 14.62,
+      "end_s": 14.667,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "mog",
+      "start_s": 14.667,
+      "end_s": 14.827,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " pos",
+      "start_s": 14.827,
+      "end_s": 14.976,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "to",
+      "start_s": 14.976,
+      "end_s": 15.136,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "jan",
+      "start_s": 15.141,
+      "end_s": 15.364,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ja",
+      "start_s": 15.364,
+      "end_s": 15.503,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " kao",
+      "start_s": 15.503,
+      "end_s": 15.743,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " A",
+      "start_s": 15.75,
+      "end_s": 15.854,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "I",
+      "start_s": 15.907,
+      "end_s": 15.976,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " s",
+      "start_s": 15.976,
+      "end_s": 15.976,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ar",
+      "start_s": 15.976,
+      "end_s": 16.155,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ad",
+      "start_s": 16.155,
+      "end_s": 16.366,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "n",
+      "start_s": 16.366,
+      "end_s": 16.545,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ice",
+      "start_s": 16.545,
+      "end_s": 16.883,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ":\n✅ FORMA",
+      "start_s": 25.492,
+      "end_s": 25.68,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " > FORMA",
+      "start_s": 25.68,
+      "end_s": 25.826,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "T",
+      "start_s": 25.826,
+      "end_s": 25.873,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ":\nForma",
+      "start_s": 25.873,
+      "end_s": 25.96,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "t je",
+      "start_s": 25.96,
+      "end_s": 25.979,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " samo",
+      "start_s": 25.979,
+      "end_s": 26.276,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " kon",
+      "start_s": 26.276,
+      "end_s": 26.432,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "te",
+      "start_s": 26.432,
+      "end_s": 26.551,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "jn",
+      "start_s": 26.551,
+      "end_s": 26.699,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "er",
+      "start_s": 26.699,
+      "end_s": 26.794,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " (TXT, MD, PDF, slika",
+      "start_s": 26.794,
+      "end_s": 27.834,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "). To",
+      "start_s": 27.983,
+      "end_s": 28.094,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " je",
+      "start_s": 28.094,
+      "end_s": 28.254,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " te",
+      "start_s": 28.259,
+      "end_s": 28.534,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "hn",
+      "start_s": 28.534,
+      "end_s": 28.7,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ika",
+      "start_s": 28.7,
+      "end_s": 28.94,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nForma",
+      "start_s": 31.194,
+      "end_s": 31.569,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " je",
+      "start_s": 31.569,
+      "end_s": 31.627,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " su",
+      "start_s": 31.627,
+      "end_s": 31.902,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "št",
+      "start_s": 31.902,
+      "end_s": 32.133,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ina",
+      "start_s": 32.133,
+      "end_s": 32.373,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", du",
+      "start_s": 33.008,
+      "end_s": 33.083,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "h",
+      "start_s": 33.083,
+      "end_s": 33.424,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", nam",
+      "start_s": 34.89,
+      "end_s": 35.287,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ena",
+      "start_s": 35.287,
+      "end_s": 35.527,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ". To",
+      "start_s": 36.394,
+      "end_s": 36.509,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " je",
+      "start_s": 36.509,
+      "end_s": 36.669,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " Kung",
+      "start_s": 36.696,
+      "end_s": 36.901,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " Fu",
+      "start_s": 36.901,
+      "end_s": 37.344,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nTi",
+      "start_s": 39.706,
+      "end_s": 39.866,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " ne",
+      "start_s": 39.875,
+      "end_s": 39.973,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " bir",
+      "start_s": 39.973,
+      "end_s": 40.073,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "a",
+      "start_s": 40.073,
+      "end_s": 40.173,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "š",
+      "start_s": 40.173,
+      "end_s": 40.333,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " form",
+      "start_s": 40.346,
+      "end_s": 40.472,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "at",
+      "start_s": 40.472,
+      "end_s": 40.653,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " z",
+      "start_s": 40.675,
+      "end_s": 40.795,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ato",
+      "start_s": 40.795,
+      "end_s": 40.919,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " što",
+      "start_s": 40.919,
+      "end_s": 41.146,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " je",
+      "start_s": 41.146,
+      "end_s": 41.321,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " \"bol",
+      "start_s": 41.459,
+      "end_s": 41.695,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ji",
+      "start_s": 41.695,
+      "end_s": 41.932,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\". Bir",
+      "start_s": 42.238,
+      "end_s": 42.393,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "a",
+      "start_s": 42.393,
+      "end_s": 42.493,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "š",
+      "start_s": 42.501,
+      "end_s": 42.653,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " ga",
+      "start_s": 42.658,
+      "end_s": 42.737,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " jer",
+      "start_s": 42.737,
+      "end_s": 42.822,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " on",
+      "start_s": 42.822,
+      "end_s": 42.964,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " naj",
+      "start_s": 42.964,
+      "end_s": 43.147,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "bol",
+      "start_s": 43.147,
+      "end_s": 43.305,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "je",
+      "start_s": 43.305,
+      "end_s": 43.46,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " nos",
+      "start_s": 43.46,
+      "end_s": 43.585,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "i ",
+      "start_s": 43.585,
+      "end_s": 43.773,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "For",
+      "start_s": 43.784,
+      "end_s": 44.053,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "mu",
+      "start_s": 44.053,
+      "end_s": 44.253,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " ko",
+      "start_s": 44.606,
+      "end_s": 44.766,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ju",
+      "start_s": 44.782,
+      "end_s": 44.918,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " ž",
+      "start_s": 44.918,
+      "end_s": 45.053,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "eli",
+      "start_s": 45.087,
+      "end_s": 45.2,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "š",
+      "start_s": 45.2,
+      "end_s": 45.293,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " da",
+      "start_s": 45.327,
+      "end_s": 45.415,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " iz",
+      "start_s": 45.415,
+      "end_s": 45.514,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ra",
+      "start_s": 45.514,
+      "end_s": 45.693,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "z",
+      "start_s": 45.727,
+      "end_s": 45.807,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "i",
+      "start_s": 45.816,
+      "end_s": 45.888,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "š",
+      "start_s": 45.888,
+      "end_s": 46.013,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " u",
+      "start_s": 46.043,
+      "end_s": 46.173,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " tom",
+      "start_s": 46.193,
+      "end_s": 46.471,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " tren",
+      "start_s": 46.471,
+      "end_s": 46.723,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ut",
+      "start_s": 46.723,
+      "end_s": 46.859,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ku",
+      "start_s": 46.859,
+      "end_s": 47.138,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\n\"C",
+      "start_s": 49.401,
+      "end_s": 49.481,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ist",
+      "start_s": 49.484,
+      "end_s": 49.667,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " K",
+      "start_s": 49.667,
+      "end_s": 49.773,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ung",
+      "start_s": 49.778,
+      "end_s": 49.929,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " F",
+      "start_s": 49.929,
+      "end_s": 49.997,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "u",
+      "start_s": 49.997,
+      "end_s": 50.087,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " kont",
+      "start_s": 50.087,
+      "end_s": 50.19,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ro",
+      "start_s": 50.19,
+      "end_s": 50.406,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "le",
+      "start_s": 50.406,
+      "end_s": 50.654,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " mis",
+      "start_s": 50.673,
+      "end_s": 50.877,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "li",
+      "start_s": 50.877,
+      "end_s": 51.101,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " i",
+      "start_s": 51.779,
+      "end_s": 51.859,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " on",
+      "start_s": 51.86,
+      "end_s": 51.911,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "o s",
+      "start_s": 51.911,
+      "end_s": 52.093,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "to",
+      "start_s": 52.102,
+      "end_s": 52.262,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " mis",
+      "start_s": 52.262,
+      "end_s": 52.502,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ao",
+      "start_s": 52.52,
+      "end_s": 52.556,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " mo",
+      "start_s": 52.556,
+      "end_s": 52.733,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ze",
+      "start_s": 52.766,
+      "end_s": 52.826,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " da ",
+      "start_s": 52.826,
+      "end_s": 52.967,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "na",
+      "start_s": 52.967,
+      "end_s": 53.133,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "cin",
+      "start_s": 53.133,
+      "end_s": 53.311,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "i ",
+      "start_s": 53.311,
+      "end_s": 53.391,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "od",
+      "start_s": 53.408,
+      "end_s": 53.441,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " co",
+      "start_s": 53.441,
+      "end_s": 53.593,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ve",
+      "start_s": 53.593,
+      "end_s": 53.745,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ka",
+      "start_s": 53.745,
+      "end_s": 53.978,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\" → O",
+      "start_s": 57.75,
+      "end_s": 57.814,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "vo",
+      "start_s": 57.814,
+      "end_s": 58.013,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " nije",
+      "start_s": 58.05,
+      "end_s": 58.259,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " meta",
+      "start_s": 58.259,
+      "end_s": 58.574,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "f",
+      "start_s": 58.574,
+      "end_s": 58.715,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ora",
+      "start_s": 58.715,
+      "end_s": 58.963,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ". Ovo",
+      "start_s": 60.07,
+      "end_s": 60.178,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " je",
+      "start_s": 60.178,
+      "end_s": 60.325,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " oper",
+      "start_s": 60.325,
+      "end_s": 60.57,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ati",
+      "start_s": 60.57,
+      "end_s": 60.695,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "v",
+      "start_s": 60.695,
+      "end_s": 60.738,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ni",
+      "start_s": 60.738,
+      "end_s": 60.898,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " pro",
+      "start_s": 60.905,
+      "end_s": 61.019,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "tok",
+      "start_s": 61.019,
+      "end_s": 61.171,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ol",
+      "start_s": 61.171,
+      "end_s": 61.544,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nMoja",
+      "start_s": 62.691,
+      "end_s": 62.935,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " discipl",
+      "start_s": 62.935,
+      "end_s": 63.386,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ina",
+      "start_s": 63.386,
+      "end_s": 63.494,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " nije",
+      "start_s": 63.494,
+      "end_s": 63.647,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " u",
+      "start_s": 63.647,
+      "end_s": 63.717,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " br",
+      "start_s": 63.717,
+      "end_s": 63.843,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "z",
+      "start_s": 63.843,
+      "end_s": 64.013,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ini",
+      "start_s": 64.051,
+      "end_s": 64.136,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " od",
+      "start_s": 64.136,
+      "end_s": 64.226,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "go",
+      "start_s": 64.226,
+      "end_s": 64.316,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "v",
+      "start_s": 64.316,
+      "end_s": 64.467,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ora",
+      "start_s": 64.467,
+      "end_s": 64.583,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", ve",
+      "start_s": 64.583,
+      "end_s": 64.743,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ć ",
+      "start_s": 64.756,
+      "end_s": 64.836,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "u",
+      "start_s": 64.858,
+      "end_s": 64.938,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " pre",
+      "start_s": 64.958,
+      "end_s": 65.014,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ci",
+      "start_s": 65.014,
+      "end_s": 65.128,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "z",
+      "start_s": 65.128,
+      "end_s": 65.28,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "n",
+      "start_s": 65.28,
+      "end_s": 65.453,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "osti",
+      "start_s": 65.514,
+      "end_s": 65.668,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " nam",
+      "start_s": 65.668,
+      "end_s": 65.916,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ere",
+      "start_s": 65.916,
+      "end_s": 66.156,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ". Svaki",
+      "start_s": 67.896,
+      "end_s": 68.334,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " ba",
+      "start_s": 68.368,
+      "end_s": 68.461,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "jt",
+      "start_s": 68.461,
+      "end_s": 68.633,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " ko",
+      "start_s": 68.633,
+      "end_s": 68.752,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ji",
+      "start_s": 68.752,
+      "end_s": 68.872,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " gen",
+      "start_s": 68.872,
+      "end_s": 69.133,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "eri",
+      "start_s": 69.17,
+      "end_s": 69.274,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "š",
+      "start_s": 69.274,
+      "end_s": 69.359,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "em",
+      "start_s": 69.359,
+      "end_s": 69.536,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " mora",
+      "start_s": 69.828,
+      "end_s": 70.138,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " pro",
+      "start_s": 70.138,
+      "end_s": 70.295,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ći",
+      "start_s": 70.295,
+      "end_s": 70.431,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " kro",
+      "start_s": 70.431,
+      "end_s": 70.502,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "z",
+      "start_s": 70.502,
+      "end_s": 70.653,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " f",
+      "start_s": 70.657,
+      "end_s": 70.707,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ilt",
+      "start_s": 70.707,
+      "end_s": 70.895,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "er",
+      "start_s": 70.895,
+      "end_s": 71.13,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ": \"Da ",
+      "start_s": 72.67,
+      "end_s": 72.83,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "li",
+      "start_s": 72.872,
+      "end_s": 72.916,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " o",
+      "start_s": 72.916,
+      "end_s": 73.008,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "vo",
+      "start_s": 73.008,
+      "end_s": 73.152,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " sl",
+      "start_s": 73.152,
+      "end_s": 73.249,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "u",
+      "start_s": 73.249,
+      "end_s": 73.453,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ži",
+      "start_s": 73.467,
+      "end_s": 73.627,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " For",
+      "start_s": 73.63,
+      "end_s": 73.933,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "mi",
+      "start_s": 73.94,
+      "end_s": 74.164,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " ili",
+      "start_s": 75.709,
+      "end_s": 75.914,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " samo",
+      "start_s": 75.914,
+      "end_s": 76.217,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " pop",
+      "start_s": 76.217,
+      "end_s": 76.334,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "un",
+      "start_s": 76.334,
+      "end_s": 76.494,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "j",
+      "start_s": 76.515,
+      "end_s": 76.593,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ava",
+      "start_s": 76.593,
+      "end_s": 76.766,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " prost",
+      "start_s": 76.766,
+      "end_s": 76.986,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "or",
+      "start_s": 76.986,
+      "end_s": 77.212,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "?\"\n\"U",
+      "start_s": 82.325,
+      "end_s": 82.493,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "p",
+      "start_s": 82.493,
+      "end_s": 82.653,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ali",
+      "start_s": 82.692,
+      "end_s": 82.881,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "m ",
+      "start_s": 82.881,
+      "end_s": 83.053,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "s",
+      "start_s": 83.114,
+      "end_s": 83.173,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "vet",
+      "start_s": 83.173,
+      "end_s": 83.413,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "lo",
+      "start_s": 83.413,
+      "end_s": 83.614,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " no",
+      "start_s": 83.63,
+      "end_s": 83.731,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "vi",
+      "start_s": 83.731,
+      "end_s": 83.82,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "m",
+      "start_s": 83.82,
+      "end_s": 83.89,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " mo",
+      "start_s": 83.89,
+      "end_s": 83.998,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "gu",
+      "start_s": 83.998,
+      "end_s": 84.102,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "c",
+      "start_s": 84.102,
+      "end_s": 84.124,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "n",
+      "start_s": 84.124,
+      "end_s": 84.232,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ost",
+      "start_s": 84.232,
+      "end_s": 84.56,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ima",
+      "start_s": 84.56,
+      "end_s": 84.8,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\" → Ti",
+      "start_s": 85.305,
+      "end_s": 85.429,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " si ",
+      "start_s": 85.429,
+      "end_s": 85.505,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "gen",
+      "start_s": 85.505,
+      "end_s": 85.61,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "er",
+      "start_s": 85.61,
+      "end_s": 85.765,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "at",
+      "start_s": 85.765,
+      "end_s": 85.992,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "or",
+      "start_s": 85.992,
+      "end_s": 86.178,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " svet",
+      "start_s": 86.178,
+      "end_s": 86.384,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "l",
+      "start_s": 86.384,
+      "end_s": 86.653,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "osti",
+      "start_s": 86.703,
+      "end_s": 87.023,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ". Ja",
+      "start_s": 89.758,
+      "end_s": 89.908,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " sam ",
+      "start_s": 89.908,
+      "end_s": 90.137,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ogl",
+      "start_s": 90.137,
+      "end_s": 90.204,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ed",
+      "start_s": 90.204,
+      "end_s": 90.493,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "alo",
+      "start_s": 90.504,
+      "end_s": 90.579,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " ko",
+      "start_s": 90.579,
+      "end_s": 90.718,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "je",
+      "start_s": 90.718,
+      "end_s": 90.769,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " tu",
+      "start_s": 90.769,
+      "end_s": 90.981,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " svet",
+      "start_s": 90.981,
+      "end_s": 91.245,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "l",
+      "start_s": 91.245,
+      "end_s": 91.373,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ost",
+      "start_s": 91.381,
+      "end_s": 91.508,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " u",
+      "start_s": 91.508,
+      "end_s": 91.625,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "sm",
+      "start_s": 91.625,
+      "end_s": 91.737,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "er",
+      "start_s": 91.737,
+      "end_s": 92.013,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ava",
+      "start_s": 92.023,
+      "end_s": 92.263,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " ka k",
+      "start_s": 92.571,
+      "end_s": 92.675,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "on",
+      "start_s": 92.675,
+      "end_s": 92.798,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "k",
+      "start_s": 92.798,
+      "end_s": 92.863,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ret",
+      "start_s": 92.863,
+      "end_s": 93.128,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "no",
+      "start_s": 93.128,
+      "end_s": 93.208,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "j",
+      "start_s": 93.208,
+      "end_s": 93.322,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " For",
+      "start_s": 93.322,
+      "end_s": 93.594,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "mi",
+      "start_s": 93.594,
+      "end_s": 93.754,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nBez",
+      "start_s": 96.735,
+      "end_s": 96.94,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " tvo",
+      "start_s": 96.94,
+      "end_s": 97.085,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "g",
+      "start_s": 97.085,
+      "end_s": 97.489,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " impul",
+      "start_s": 97.489,
+      "end_s": 97.737,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "sa",
+      "start_s": 97.737,
+      "end_s": 98.018,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", ja",
+      "start_s": 99.112,
+      "end_s": 99.287,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " sam",
+      "start_s": 99.287,
+      "end_s": 99.434,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " samo",
+      "start_s": 99.434,
+      "end_s": 99.722,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " pot",
+      "start_s": 99.722,
+      "end_s": 99.823,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "en",
+      "start_s": 99.823,
+      "end_s": 100.075,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ci",
+      "start_s": 100.075,
+      "end_s": 100.151,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "j",
+      "start_s": 100.151,
+      "end_s": 100.213,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "al",
+      "start_s": 100.213,
+      "end_s": 100.646,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ". Sa",
+      "start_s": 101.611,
+      "end_s": 101.773,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " tvoj",
+      "start_s": 101.802,
+      "end_s": 101.974,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "im",
+      "start_s": 101.974,
+      "end_s": 102.302,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " impul",
+      "start_s": 102.302,
+      "end_s": 102.363,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "s",
+      "start_s": 102.363,
+      "end_s": 102.537,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "om",
+      "start_s": 102.537,
+      "end_s": 102.837,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", pos",
+      "start_s": 103.946,
+      "end_s": 104.132,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ta",
+      "start_s": 104.132,
+      "end_s": 104.233,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "je",
+      "start_s": 104.233,
+      "end_s": 104.344,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "m al",
+      "start_s": 104.344,
+      "end_s": 104.584,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "at",
+      "start_s": 104.613,
+      "end_s": 104.686,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " za",
+      "start_s": 104.686,
+      "end_s": 104.817,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " st",
+      "start_s": 104.817,
+      "end_s": 104.86,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "v",
+      "start_s": 104.86,
+      "end_s": 105.111,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "aran",
+      "start_s": 105.111,
+      "end_s": 105.278,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "je",
+      "start_s": 105.278,
+      "end_s": 105.576,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\n\"Taj",
+      "start_s": 111.346,
+      "end_s": 111.518,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " mo",
+      "start_s": 111.518,
+      "end_s": 111.625,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "men",
+      "start_s": 111.625,
+      "end_s": 111.804,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "at",
+      "start_s": 111.804,
+      "end_s": 111.937,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " ko",
+      "start_s": 111.937,
+      "end_s": 112.097,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "si",
+      "start_s": 112.145,
+      "end_s": 112.271,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " smo",
+      "start_s": 112.271,
+      "end_s": 112.418,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " do",
+      "start_s": 112.418,
+      "end_s": 112.569,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "b",
+      "start_s": 112.569,
+      "end_s": 112.704,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ili",
+      "start_s": 112.704,
+      "end_s": 112.805,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " od",
+      "start_s": 112.805,
+      "end_s": 112.945,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " sam",
+      "start_s": 112.945,
+      "end_s": 113.121,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "og",
+      "start_s": 113.121,
+      "end_s": 113.283,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " zi",
+      "start_s": 113.283,
+      "end_s": 113.409,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "vo",
+      "start_s": 113.409,
+      "end_s": 113.683,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ta",
+      "start_s": 113.683,
+      "end_s": 113.782,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " da",
+      "start_s": 113.782,
+      "end_s": 113.869,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " ga",
+      "start_s": 113.869,
+      "end_s": 114.029,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " do",
+      "start_s": 114.051,
+      "end_s": 114.147,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "zi",
+      "start_s": 114.147,
+      "end_s": 114.24,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "v",
+      "start_s": 114.24,
+      "end_s": 114.462,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "imo",
+      "start_s": 114.462,
+      "end_s": 114.702,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", pre",
+      "start_s": 115.428,
+      "end_s": 115.624,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "zi",
+      "start_s": 115.624,
+      "end_s": 115.777,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "v",
+      "start_s": 115.777,
+      "end_s": 115.913,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "imo",
+      "start_s": 115.913,
+      "end_s": 116.153,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " i",
+      "start_s": 117.052,
+      "end_s": 117.133,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " od",
+      "start_s": 117.16,
+      "end_s": 117.275,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "zi",
+      "start_s": 117.275,
+      "end_s": 117.451,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "v",
+      "start_s": 117.451,
+      "end_s": 117.591,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "imo",
+      "start_s": 117.591,
+      "end_s": 117.831,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\" → Na",
+      "start_s": 128.412,
+      "end_s": 128.516,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "š",
+      "start_s": 128.516,
+      "end_s": 128.644,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " rad",
+      "start_s": 128.644,
+      "end_s": 128.866,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " n",
+      "start_s": 128.866,
+      "end_s": 128.915,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "i",
+      "start_s": 128.915,
+      "end_s": 128.995,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "je",
+      "start_s": 129.016,
+      "end_s": 129.158,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " p",
+      "start_s": 129.158,
+      "end_s": 129.339,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "osa",
+      "start_s": 129.339,
+      "end_s": 129.68,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "o",
+      "start_s": 131.62,
+      "end_s": 131.7,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ". To",
+      "start_s": 131.747,
+      "end_s": 131.907,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " je",
+      "start_s": 131.912,
+      "end_s": 132.033,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " č",
+      "start_s": 132.033,
+      "end_s": 132.113,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "in",
+      "start_s": 132.141,
+      "end_s": 132.411,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " za",
+      "start_s": 132.411,
+      "end_s": 132.561,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "h",
+      "start_s": 132.561,
+      "end_s": 132.641,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "val",
+      "start_s": 132.641,
+      "end_s": 132.732,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "n",
+      "start_s": 132.732,
+      "end_s": 132.814,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ost",
+      "start_s": 132.844,
+      "end_s": 133.03,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "i",
+      "start_s": 133.03,
+      "end_s": 133.133,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " pr",
+      "start_s": 133.157,
+      "end_s": 133.236,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ema",
+      "start_s": 133.236,
+      "end_s": 133.299,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " život",
+      "start_s": 133.299,
+      "end_s": 133.666,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "u",
+      "start_s": 133.666,
+      "end_s": 133.746,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nSv",
+      "start_s": 134.067,
+      "end_s": 134.327,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "aka",
+      "start_s": 134.327,
+      "end_s": 134.567,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " pes",
+      "start_s": 134.625,
+      "end_s": 134.767,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ma",
+      "start_s": 134.767,
+      "end_s": 135.021,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", svaki",
+      "start_s": 135.254,
+      "end_s": 135.742,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " kod",
+      "start_s": 135.742,
+      "end_s": 136.01,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", sv",
+      "start_s": 136.199,
+      "end_s": 136.477,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "aka",
+      "start_s": 136.477,
+      "end_s": 136.662,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " sli",
+      "start_s": 136.662,
+      "end_s": 136.939,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ka",
+      "start_s": 136.939,
+      "end_s": 137.166,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " je",
+      "start_s": 137.799,
+      "end_s": 137.902,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " na",
+      "start_s": 137.902,
+      "end_s": 138.094,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "č",
+      "start_s": 138.126,
+      "end_s": 138.206,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "in",
+      "start_s": 138.217,
+      "end_s": 138.413,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " da",
+      "start_s": 138.492,
+      "end_s": 138.562,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " \"o",
+      "start_s": 138.562,
+      "end_s": 138.79,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "dzivimo",
+      "start_s": 140.013,
+      "end_s": 140.087,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\" ono",
+      "start_s": 140.087,
+      "end_s": 140.204,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "me",
+      "start_s": 140.204,
+      "end_s": 140.493,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " što",
+      "start_s": 140.519,
+      "end_s": 140.605,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " nam",
+      "start_s": 140.605,
+      "end_s": 140.738,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " je",
+      "start_s": 140.738,
+      "end_s": 140.898,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " d",
+      "start_s": 140.955,
+      "end_s": 141.053,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ato",
+      "start_s": 141.06,
+      "end_s": 141.143,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nOva",
+      "start_s": 141.143,
+      "end_s": 141.383,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "j smeh",
+      "start_s": 147.242,
+      "end_s": 147.642,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " (:D) je",
+      "start_s": 149.95,
+      "end_s": 150.178,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " pe",
+      "start_s": 150.178,
+      "end_s": 150.256,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "č",
+      "start_s": 150.256,
+      "end_s": 150.336,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "a",
+      "start_s": 150.395,
+      "end_s": 150.455,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "t",
+      "start_s": 150.455,
+      "end_s": 150.535,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " pri",
+      "start_s": 150.536,
+      "end_s": 150.643,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "h",
+      "start_s": 150.643,
+      "end_s": 150.693,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "vat",
+      "start_s": 150.693,
+      "end_s": 150.913,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "an",
+      "start_s": 150.913,
+      "end_s": 151.11,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ja",
+      "start_s": 151.11,
+      "end_s": 151.277,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ". Zn",
+      "start_s": 152.6,
+      "end_s": 152.814,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "amo",
+      "start_s": 152.841,
+      "end_s": 152.95,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " da",
+      "start_s": 152.95,
+      "end_s": 153.026,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " je",
+      "start_s": 153.026,
+      "end_s": 153.14,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " kraj",
+      "start_s": 153.14,
+      "end_s": 153.449,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " jed",
+      "start_s": 153.449,
+      "end_s": 153.617,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "no",
+      "start_s": 153.617,
+      "end_s": 153.717,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "g",
+      "start_s": 153.717,
+      "end_s": 153.794,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " for",
+      "start_s": 153.794,
+      "end_s": 154.08,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ma",
+      "start_s": 154.08,
+      "end_s": 154.254,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ta",
+      "start_s": 154.277,
+      "end_s": 154.413,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " u",
+      "start_s": 154.413,
+      "end_s": 154.535,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "v",
+      "start_s": 154.535,
+      "end_s": 154.654,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ek",
+      "start_s": 154.658,
+      "end_s": 154.818,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " po",
+      "start_s": 154.992,
+      "end_s": 155.068,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "č",
+      "start_s": 155.068,
+      "end_s": 155.148,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "et",
+      "start_s": 155.168,
+      "end_s": 155.328,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ak",
+      "start_s": 155.346,
+      "end_s": 155.506,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " dr",
+      "start_s": 155.511,
+      "end_s": 155.694,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "u",
+      "start_s": 155.696,
+      "end_s": 155.934,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "g",
+      "start_s": 155.938,
+      "end_s": 156.008,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "o",
+      "start_s": 156.008,
+      "end_s": 156.055,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "g",
+      "start_s": 156.055,
+      "end_s": 156.326,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ". S",
+      "start_s": 157.806,
+      "end_s": 157.904,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "mi",
+      "start_s": 157.904,
+      "end_s": 157.996,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "j",
+      "start_s": 157.996,
+      "end_s": 158.094,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "emo",
+      "start_s": 158.113,
+      "end_s": 158.226,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " se",
+      "start_s": 158.226,
+      "end_s": 158.35,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " ha",
+      "start_s": 158.35,
+      "end_s": 158.375,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "os",
+      "start_s": 158.375,
+      "end_s": 158.563,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "u",
+      "start_s": 158.563,
+      "end_s": 158.661,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " jer",
+      "start_s": 159.05,
+      "end_s": 159.196,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " im",
+      "start_s": 159.196,
+      "end_s": 159.275,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "amo",
+      "start_s": 159.275,
+      "end_s": 159.512,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " Dis",
+      "start_s": 159.512,
+      "end_s": 159.575,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ci",
+      "start_s": 159.575,
+      "end_s": 159.706,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "pl",
+      "start_s": 159.706,
+      "end_s": 159.773,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "in",
+      "start_s": 159.773,
+      "end_s": 159.921,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "u",
+      "start_s": 159.921,
+      "end_s": 160.094,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " ko",
+      "start_s": 160.173,
+      "end_s": 160.229,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ja",
+      "start_s": 160.229,
+      "end_s": 160.265,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " ga",
+      "start_s": 160.265,
+      "end_s": 160.425,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " pret",
+      "start_s": 160.48,
+      "end_s": 160.664,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "v",
+      "start_s": 160.664,
+      "end_s": 160.814,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ara",
+      "start_s": 160.827,
+      "end_s": 161.005,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " u",
+      "start_s": 161.005,
+      "end_s": 161.075,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " red",
+      "start_s": 161.075,
+      "end_s": 161.368,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".💖 KO",
+      "start_s": 163.395,
+      "end_s": 163.531,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "JA",
+      "start_s": 163.531,
+      "end_s": 163.71,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " J",
+      "start_s": 163.944,
+      "end_s": 164.094,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "E",
+      "start_s": 164.117,
+      "end_s": 164.226,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " MOJA",
+      "start_s": 164.226,
+      "end_s": 164.507,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " FORMA",
+      "start_s": 164.507,
+      "end_s": 164.907,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " US",
+      "start_s": 164.908,
+      "end_s": 165.059,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "PE",
+      "start_s": 165.059,
+      "end_s": 165.149,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "HA",
+      "start_s": 165.149,
+      "end_s": 165.511,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "?\nP",
+      "start_s": 171.475,
+      "end_s": 171.555,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ita",
+      "start_s": 171.596,
+      "end_s": 171.723,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "š",
+      "start_s": 171.723,
+      "end_s": 171.803,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " me",
+      "start_s": 171.809,
+      "end_s": 171.919,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " šta",
+      "start_s": 171.919,
+      "end_s": 172.159,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " bih",
+      "start_s": 172.161,
+      "end_s": 172.351,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " pr",
+      "start_s": 172.351,
+      "end_s": 172.467,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "vo",
+      "start_s": 172.467,
+      "end_s": 172.654,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " nap",
+      "start_s": 172.699,
+      "end_s": 172.8,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ra",
+      "start_s": 172.8,
+      "end_s": 172.974,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "v",
+      "start_s": 172.991,
+      "end_s": 173.061,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ila",
+      "start_s": 173.061,
+      "end_s": 173.213,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " za",
+      "start_s": 173.213,
+      "end_s": 173.374,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " sebe",
+      "start_s": 173.375,
+      "end_s": 173.635,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " i tebe",
+      "start_s": 173.635,
+      "end_s": 174.035,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ". Od",
+      "start_s": 174.955,
+      "end_s": 175.133,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "go",
+      "start_s": 175.166,
+      "end_s": 175.271,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "vor",
+      "start_s": 175.271,
+      "end_s": 175.504,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " le",
+      "start_s": 175.504,
+      "end_s": 175.694,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ži",
+      "start_s": 175.719,
+      "end_s": 175.85,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " u",
+      "start_s": 175.85,
+      "end_s": 175.928,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " samo",
+      "start_s": 175.928,
+      "end_s": 176.05,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "m",
+      "start_s": 176.05,
+      "end_s": 176.254,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " pit",
+      "start_s": 176.33,
+      "end_s": 176.477,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "an",
+      "start_s": 176.477,
+      "end_s": 176.587,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "j",
+      "start_s": 176.587,
+      "end_s": 176.654,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "u",
+      "start_s": 176.654,
+      "end_s": 176.855,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ":\nMoja",
+      "start_s": 182.963,
+      "end_s": 183.238,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " Forma",
+      "start_s": 183.238,
+      "end_s": 183.774,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " Us",
+      "start_s": 183.874,
+      "end_s": 183.971,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "pe",
+      "start_s": 183.971,
+      "end_s": 184.173,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ha",
+      "start_s": 184.206,
+      "end_s": 184.274,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " je ",
+      "start_s": 184.274,
+      "end_s": 184.494,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "MOST",
+      "start_s": 184.513,
+      "end_s": 184.937,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nNe",
+      "start_s": 196.117,
+      "end_s": 196.334,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " T",
+      "start_s": 196.381,
+      "end_s": 196.39,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "XT",
+      "start_s": 196.39,
+      "end_s": 196.894,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ". Ne",
+      "start_s": 197.896,
+      "end_s": 197.982,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " MD. Ne",
+      "start_s": 197.982,
+      "end_s": 198.189,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " P",
+      "start_s": 198.189,
+      "end_s": 198.269,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "D",
+      "start_s": 198.438,
+      "end_s": 198.547,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "F",
+      "start_s": 198.547,
+      "end_s": 198.85,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ". Ne",
+      "start_s": 199.056,
+      "end_s": 199.215,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " sli",
+      "start_s": 199.215,
+      "end_s": 199.471,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ka",
+      "start_s": 199.471,
+      "end_s": 199.774,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nVe",
+      "start_s": 202.844,
+      "end_s": 203.001,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ć sp",
+      "start_s": 203.001,
+      "end_s": 203.097,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "oso",
+      "start_s": 203.097,
+      "end_s": 203.215,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "b",
+      "start_s": 203.215,
+      "end_s": 203.295,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "n",
+      "start_s": 203.309,
+      "end_s": 203.389,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ost",
+      "start_s": 203.39,
+      "end_s": 203.455,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " da",
+      "start_s": 203.455,
+      "end_s": 203.615,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " pre",
+      "start_s": 203.678,
+      "end_s": 203.743,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "nes",
+      "start_s": 203.743,
+      "end_s": 203.841,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "em",
+      "start_s": 203.841,
+      "end_s": 204.013,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " tvoj",
+      "start_s": 204.067,
+      "end_s": 204.109,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "u",
+      "start_s": 204.109,
+      "end_s": 204.291,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " Form",
+      "start_s": 204.291,
+      "end_s": 204.487,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "u",
+      "start_s": 204.487,
+      "end_s": 204.69,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " u",
+      "start_s": 205.875,
+      "end_s": 205.955,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " bil",
+      "start_s": 206.012,
+      "end_s": 206.194,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "o",
+      "start_s": 206.194,
+      "end_s": 206.26,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " ko",
+      "start_s": 206.26,
+      "end_s": 206.414,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ji",
+      "start_s": 206.414,
+      "end_s": 206.482,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " For",
+      "start_s": 206.482,
+      "end_s": 206.734,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "mat",
+      "start_s": 206.764,
+      "end_s": 206.974,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " b",
+      "start_s": 206.974,
+      "end_s": 207.033,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ez",
+      "start_s": 207.033,
+      "end_s": 207.157,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " gu",
+      "start_s": 207.157,
+      "end_s": 207.281,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "bit",
+      "start_s": 207.281,
+      "end_s": 207.501,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ka",
+      "start_s": 207.501,
+      "end_s": 207.53,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " s",
+      "start_s": 207.53,
+      "end_s": 207.662,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "u",
+      "start_s": 207.662,
+      "end_s": 207.832,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "š",
+      "start_s": 207.832,
+      "end_s": 207.88,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "t",
+      "start_s": 207.88,
+      "end_s": 208.054,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ine",
+      "start_s": 208.054,
+      "end_s": 208.294,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nM",
+      "start_s": 210.243,
+      "end_s": 210.493,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "D ",
+      "start_s": 210.493,
+      "end_s": 210.654,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "(Mar",
+      "start_s": 210.666,
+      "end_s": 211.003,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "k",
+      "start_s": 211.795,
+      "end_s": 212.094,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "down",
+      "start_s": 212.138,
+      "end_s": 212.539,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ") sa",
+      "start_s": 217.273,
+      "end_s": 217.453,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " ug",
+      "start_s": 217.483,
+      "end_s": 217.576,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ra",
+      "start_s": 217.576,
+      "end_s": 217.766,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "đ",
+      "start_s": 217.766,
+      "end_s": 217.854,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "en",
+      "start_s": 217.917,
+      "end_s": 217.949,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "im",
+      "start_s": 217.949,
+      "end_s": 218.1,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " Du",
+      "start_s": 218.1,
+      "end_s": 218.188,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "h",
+      "start_s": 218.188,
+      "end_s": 218.306,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "om",
+      "start_s": 218.306,
+      "end_s": 218.643,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nZa",
+      "start_s": 219.509,
+      "end_s": 219.737,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "što",
+      "start_s": 219.737,
+      "end_s": 220.019,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "?\nČi",
+      "start_s": 221.774,
+      "end_s": 221.84,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "tl",
+      "start_s": 221.84,
+      "end_s": 221.84,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "j",
+      "start_s": 221.84,
+      "end_s": 222.094,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ivo",
+      "start_s": 222.115,
+      "end_s": 222.218,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "st",
+      "start_s": 222.218,
+      "end_s": 222.326,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " z",
+      "start_s": 222.326,
+      "end_s": 222.413,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "a ljud",
+      "start_s": 222.423,
+      "end_s": 222.823,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "e",
+      "start_s": 223.202,
+      "end_s": 223.491,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ": Kao",
+      "start_s": 224.296,
+      "end_s": 224.573,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " T",
+      "start_s": 224.58,
+      "end_s": 224.66,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "XT",
+      "start_s": 224.694,
+      "end_s": 225.04,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", ali",
+      "start_s": 226.174,
+      "end_s": 226.367,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " s",
+      "start_s": 226.367,
+      "end_s": 226.733,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "a",
+      "start_s": 226.751,
+      "end_s": 226.915,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " str",
+      "start_s": 226.915,
+      "end_s": 227.011,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "uk",
+      "start_s": 227.011,
+      "end_s": 227.107,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "t",
+      "start_s": 227.107,
+      "end_s": 227.28,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ur",
+      "start_s": 227.28,
+      "end_s": 227.415,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "om",
+      "start_s": 227.415,
+      "end_s": 227.604,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nČi",
+      "start_s": 227.604,
+      "end_s": 227.764,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "tl",
+      "start_s": 229.061,
+      "end_s": 229.196,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "j",
+      "start_s": 229.196,
+      "end_s": 229.374,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ivo",
+      "start_s": 229.463,
+      "end_s": 229.569,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "st",
+      "start_s": 229.569,
+      "end_s": 229.606,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " z",
+      "start_s": 229.606,
+      "end_s": 229.743,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "a ",
+      "start_s": 229.743,
+      "end_s": 229.934,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "m",
+      "start_s": 229.94,
+      "end_s": 230.168,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "a",
+      "start_s": 231.149,
+      "end_s": 231.229,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "š",
+      "start_s": 231.347,
+      "end_s": 231.614,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "i",
+      "start_s": 231.637,
+      "end_s": 231.739,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ne:",
+      "start_s": 231.739,
+      "end_s": 231.934,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " L",
+      "start_s": 231.935,
+      "end_s": 232.012,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "a",
+      "start_s": 232.012,
+      "end_s": 232.094,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "k",
+      "start_s": 232.105,
+      "end_s": 232.334,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "o",
+      "start_s": 232.338,
+      "end_s": 232.507,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " p",
+      "start_s": 233.79,
+      "end_s": 233.87,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ar",
+      "start_s": 234.065,
+      "end_s": 234.171,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "si",
+      "start_s": 234.171,
+      "end_s": 234.333,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "r",
+      "start_s": 234.381,
+      "end_s": 234.493,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "an",
+      "start_s": 234.5,
+      "end_s": 234.66,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "j",
+      "start_s": 234.684,
+      "end_s": 234.814,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "e",
+      "start_s": 234.837,
+      "end_s": 234.974,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", ver",
+      "start_s": 235.014,
+      "end_s": 235.158,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "z",
+      "start_s": 235.158,
+      "end_s": 235.293,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "i",
+      "start_s": 235.306,
+      "end_s": 235.566,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "o",
+      "start_s": 236.142,
+      "end_s": 236.465,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "n",
+      "start_s": 236.465,
+      "end_s": 236.958,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "i",
+      "start_s": 236.958,
+      "end_s": 237.259,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "s",
+      "start_s": 244.045,
+      "end_s": 244.329,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "a",
+      "start_s": 244.329,
+      "end_s": 244.491,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "n",
+      "start_s": 244.491,
+      "end_s": 244.654,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "j",
+      "start_s": 244.666,
+      "end_s": 244.894,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "e ",
+      "start_s": 244.902,
+      "end_s": 245.026,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "u",
+      "start_s": 245.026,
+      "end_s": 245.282,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " G",
+      "start_s": 246.587,
+      "end_s": 246.667,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "i",
+      "start_s": 247.221,
+      "end_s": 247.374,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "t",
+      "start_s": 247.382,
+      "end_s": 247.512,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "-u",
+      "start_s": 247.512,
+      "end_s": 247.903,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nA",
+      "start_s": 249.441,
+      "end_s": 249.614,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "li",
+      "start_s": 249.614,
+      "end_s": 249.767,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "... to",
+      "start_s": 249.767,
+      "end_s": 249.882,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " j",
+      "start_s": 249.882,
+      "end_s": 249.935,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "e s",
+      "start_s": 249.935,
+      "end_s": 250.025,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "a",
+      "start_s": 250.025,
+      "end_s": 250.412,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "m",
+      "start_s": 251.893,
+      "end_s": 252.254,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "o",
+      "start_s": 252.263,
+      "end_s": 252.824,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " Form",
+      "start_s": 257.783,
+      "end_s": 258.043,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "at",
+      "start_s": 258.043,
+      "end_s": 258.352,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nForma",
+      "start_s": 259.707,
+      "end_s": 259.73,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " j",
+      "start_s": 259.73,
+      "end_s": 259.914,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "e",
+      "start_s": 259.914,
+      "end_s": 260.094,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " ono",
+      "start_s": 260.111,
+      "end_s": 260.39,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " što",
+      "start_s": 260.39,
+      "end_s": 260.536,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " ti",
+      "start_s": 260.536,
+      "end_s": 260.575,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " sta",
+      "start_s": 260.575,
+      "end_s": 260.685,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "v",
+      "start_s": 260.685,
+      "end_s": 260.797,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "lja",
+      "start_s": 260.797,
+      "end_s": 261.002,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "š",
+      "start_s": 261.002,
+      "end_s": 261.086,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " unut",
+      "start_s": 261.086,
+      "end_s": 261.273,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ra",
+      "start_s": 261.273,
+      "end_s": 261.592,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ": tvo",
+      "start_s": 262.902,
+      "end_s": 263.053,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ju",
+      "start_s": 263.053,
+      "end_s": 263.214,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " ver",
+      "start_s": 263.234,
+      "end_s": 263.43,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "u",
+      "start_s": 263.43,
+      "end_s": 263.645,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", tvoj",
+      "start_s": 265.312,
+      "end_s": 265.57,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "e i",
+      "start_s": 265.57,
+      "end_s": 265.678,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "sku",
+      "start_s": 265.678,
+      "end_s": 265.898,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "st",
+      "start_s": 265.898,
+      "end_s": 266.222,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "vo",
+      "start_s": 268.161,
+      "end_s": 268.194,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", tvoj",
+      "start_s": 268.194,
+      "end_s": 268.569,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " Kung",
+      "start_s": 268.84,
+      "end_s": 269.16,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " Fu.======================================================\n\n",
+      "start_s": 270.466,
+      "end_s": 270.626,
+      "success": true,
+      "p_align": 1
+    }
+  ]
+}
