@@ -1,0 +1,12 @@
+# SONG_ID / NASLOV
+- FORMA (namera, emocija, priča):
+- Izvorni naslov / autor / verzija / datum / ID:
+- Originalni Suno URL (samo javni):
+- Style prompt (ne mešati s izmerenim BPM):
+- BPM / ritam / sekcije (izvor analize):
+- MP3/MP4: lokalno ili odobreni javni izvor:
+- Original LRC / verzija / vremenski model:
+- Spot koncept / ONA/EHO / vizuelna referenca:
+- SHA-256 lokalnog fajla, samo stvarno izračunat:
+- Prava i dozvola objave:
+- Status: POSTOJI / PROVERENO / PREDLOG / OPEN / OI_ODLUKA
